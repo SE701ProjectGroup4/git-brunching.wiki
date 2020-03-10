@@ -1,0 +1,28 @@
+## Table of Contents
+### Overview
+* [Home](https://github.com/SE701Group3/restaurant-manager/wiki)
+
+### Contribution
+* [Getting started with contribution]()
+* [Github Issues and Label Conventions]()
+* [Git Workflow]()
+* [Github Pull Request Guide]()
+* [Coding Conventions]()
+
+### Architecture
+#### Front End Structure
+* [Landing Page](https://github.com/SE701Group3/restaurant-manager/wiki/Landing-Page)
+* [Booking Page](https://github.com/SE701Group3/restaurant-manager/wiki/Booking-Page)
+* [Confirmation Page](https://github.com/SE701Group3/restaurant-manager/wiki/Confirmation-Page)
+* [Ordering Page](https://github.com/SE701Group3/restaurant-manager/wiki/Ordering-Page)
+* [View Order Page](https://github.com/SE701Group3/restaurant-manager/wiki/View-Order-Page)
+#### Back End Structure
+* [Architecture]()
+* [Data Processing & Database Schema](https://github.com/SE701Group3/restaurant-manager/wiki/Data-Processing-&-Database-Schema)
+
+### Assignment Related Content
+* [Meeting Minutes](https://github.com/SE701Group3/restaurant-manager/wiki/Meeting-Minutes)
+* [Team](https://github.com/SE701Group3/restaurant-manager/wiki/Team)
+
+### Quick Links
+* [Slack](https://app.slack.com/client/TUD29LSNP/CUQGKU3B7)
