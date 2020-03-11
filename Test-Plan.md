@@ -29,4 +29,22 @@ The most critical performance measures to test are:
 
 # 3. Features to be tested
 The following is a list of the areas to be focused on during testing of the application.
+![image](https://user-images.githubusercontent.com/49338344/76411037-d59a0680-63f5-11ea-8409-f852ea48e80e.png)
 
+# 4. Features not to be tested
+The following is a list of the areas that will not be specifically addressed.
+* TBD
+
+# 5. Process Overview
+The following represents the overall flow of the testing process:
+1. Identify the requirements to be tested. All test cases shall be derived base on requirements and design.
+2. Test data and test case reviewing to ensure that the test module has been fully tested and test data and test case suit 
+   for it.
+3. Identify the expected result for each test
+4. Test framework set up
+5. Organize the test cases
+6. Perform the tests
+7. Successful unit testing is required before the unit is eligible for component integration testing 
+8. Unsuccessful testing requires generating a bug on bug tracking system or a bug report task. It should include bug 
+   description, replicate process and environment if required. 
+9. The bug has to be verified after fixing it.
