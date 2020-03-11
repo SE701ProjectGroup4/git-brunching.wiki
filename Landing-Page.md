@@ -1,1 +1,2 @@
+![](https://drive.google.com/drive/u/0/folders/1eqcuQztN3rCqSlayXneAuFAmzeifmz_C)
 The landing page will allow the user to see the Menu by clicking on a dropdown icon. In addition, there will be icon buttons leading to the View Order and Booking pages. The View Order page can only be accessed if the customer enters in their booking code. The Booking page is where the user can book a table and number of seats for their meal, provided they will be eating at the restaurant. 
