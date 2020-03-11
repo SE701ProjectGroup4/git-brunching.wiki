@@ -1,0 +1,49 @@
+## Entire Team
+### **Meeting 1: 6/03/2020**
+**Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore, Liam Caldwell, Summer Ren, Brian Nguyen, Hassaan Mirza, Nidhinesh Nand, Aditya Krishnan, George McErlean, Alex Kim  , Kungeng Wu, Chuyang Chen
+
+**Aim of Meeting:** Discuss and choose our Open Source Software Project
+
+### Main Points Discussed:
+- After a group poll had accumulated votes, the most popular ideas were discussed. These included: a local food feed similar to Zomato, a news feed app or a restaurant booking manager.
+- The restaurant booking manager was chosen due to the ability to expand its width to include multiple components and involve all members of the team. 
+- Present members split into two sub-teams, Front-End and Back-End based on skills.
+- The Front-End team decided on designing in JavaScript, using the React framework.
+- The Back-End team decided on using C# but have not yet chosen a framework. 
+
+### Aims for Next Meeting:
+- The Back-End team will have decided on a framework and database system.
+- Moving forward, the Front-End and Back-End teams will meet separately. The team leads will have meetings to co-ordinate the two components and ensure the code bases will integrate together smoothly.
+
+## Front-End Team
+
+### **Meeting 1: 11/03/2020**
+**Present Members:**
+
+**Aim of Meeting:** Discuss current front-end plan and designate issues
+
+### Main Points Discussed:
+
+### Aims for Next Meeting:
+
+
+
+## Back-End Team
+### **Meeting 1: 10/03/2020**
+**Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore  
+**Aim of Meeting:**  Determine next steps for each developer with the back-end template now created
+
+### Main Points Discussed:
+- .net was decided as the framework to be used for the back-end and would be written in C#
+- Sprints (from the Scrum workflow) would be utilised to develop the back-end. Currently, 3 sprints will be executed, each lasting 3-4 days. These will be focused on: restaurant bookings for patrons, adding orders to bookings and, if time permitting, adding management functionality for restaurant owners. 
+- git rebase vs git merge master. The two options were discussed and a collaborative decision was made to use git rebase.
+- Required API's for the bookings sprint were created. These include posting available booking times, creating a booking and managing a booking in the future
+- Two sub-teams were created and each assigned 4 API's to develop during the first sprint.  
+Team 1: Ahmad, Ming, Miles  
+Team 2: Grace, Jacob, Liam
+
+### Aims for Next Meeting:
+- Each sub-team has completed the 4 API's assigned to their group and have a pull request in process
+- Each member will complete a light brainstorm of the API's required for the second sprint surrounding ordering food with a booking
+
+## Testing Team
