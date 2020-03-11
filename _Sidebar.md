@@ -19,7 +19,7 @@
 * [View Order Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
 #### Back End Structure
 * [Architecture]()
-* [Data Processing & Database Schema](https://github.com/SE701Group3/restaurant-manager/wiki/Data-Processing-&-Database-Schema)
+* [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
 
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/restaurant-manager/wiki/Meeting-Minutes)
