@@ -12,18 +12,17 @@
    git remote add upstream https://github.com/<upstream-owner>/restaurant-manager
    ```
 
-2. Update your local repository with the most recent code from the main repository.
+2. Update your local repository master with the most recent code from the main repository.
 
    ```bash
    git checkout master
-   git fetch upstream <feature-branch-name>
+   git pull --rebase upstream master
    ```
 
-3. For every new issue, branch off from master and create a new branch such as: 
+3. For every new issue, branch off from master and create a new branch. The branch should follow the branch naming coventions as listed on the wiki. Branch of master with the following command: 
 
    ```bash
    # For example: 
-   git checkout -b bug/{bug-desc}
    git checkout -b feature/{feature-desc}
    ...
    ```
@@ -35,7 +34,10 @@
 6. Rebase the upstream branch into your local branch by doing the following: 
 
    ```bash
-   git pull --rebase upstream <feature-branch-name>
+   git checkout master
+   git pull --rebase upstream master 
+   git checkout {name-of-work-branch}
+   git rebase master
    ```
 
 7. Push your local branch up to your forked repository by doing the following:
