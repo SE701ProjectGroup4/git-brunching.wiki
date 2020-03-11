@@ -16,7 +16,7 @@
 * [Booking Page](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page)
 * [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 * [Ordering Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
-* [View Order Page](https://github.com/SE701Group3/restaurant-manager/wiki/View-Order-Page)
+* [View Order Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
 #### Back End Structure
 * [Architecture]()
 * [Data Processing & Database Schema](https://github.com/SE701Group3/restaurant-manager/wiki/Data-Processing-&-Database-Schema)
