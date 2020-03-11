@@ -2,9 +2,9 @@ To contribute to this project, you need to learn about issues and labels, and ho
 
 # Issues
 #### There are 3 types of issues
-* Feature requests - To request a feature being added to the project
-* Bug reports - To report a bug 
-* Misc Requests - A general purpose issue, but generally used to request changes to the project workflow, repo settings, or maintenance.
+* **Feature requests** - To request a feature being added to the project
+* **Bug reports** - To report a bug 
+* **Misc Requests** - A general purpose issue, but generally used to request changes to the project workflow, repo settings, or maintenance.
 
 #### The issue life cycle looks like this:
 1. Create the issue using one of the three templates. Labels will be automatically added, but you may need to configure them if they're more specific.
