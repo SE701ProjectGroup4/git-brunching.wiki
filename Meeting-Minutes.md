@@ -37,10 +37,10 @@ Booking - Details: Aditya
 Confirmation: George  
 Edit Booking Popup: Chuyang  
 
-- Decided upon Code Review pairs for when pull requests are being made. Brian is part of all pairs.
-George - Hassaan
-Chuyang - Aditya
-Alex - Kungeng
+- Decided upon Code Review pairs for when pull requests are being made. Brian is part of all pairs.  
+George - Hassaan  
+Chuyang - Aditya  
+Alex - Kungeng  
 
 
 ### Aims for Next Meeting:
