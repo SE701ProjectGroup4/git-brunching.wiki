@@ -15,8 +15,8 @@
 2. Update your local repository with the most recent code from the main repository.
 
    ```bash
-   git checkout <feature-branch-name>
-   git pull upstream <feature-branch-name>
+   git checkout master
+   git fetch upstream <feature-branch-name>
    ```
 
 3. For every new issue, branch off from master and create a new branch such as: 
