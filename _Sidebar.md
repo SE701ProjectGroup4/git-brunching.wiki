@@ -12,7 +12,7 @@
 
 ### Architecture
 #### Front End Structure
-* [Landing Page](https://github.com/SE701Group3/restaurant-manager/wiki/Landing-Page)
+* [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
 * [Booking Page](https://github.com/SE701Group3/restaurant-manager/wiki/Booking-Page)
 * [Confirmation Page](https://github.com/SE701Group3/restaurant-manager/wiki/Confirmation-Page)
 * [Ordering Page](https://github.com/SE701Group3/restaurant-manager/wiki/Ordering-Page)
