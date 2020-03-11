@@ -28,6 +28,7 @@
 - Went over initial design and compared it to new design, going through panel by panel. Decided upon flow is landing page for restaurant selection, with a button to edit bookings. Then, a page with form to enter the number of seats needed and date. The page refreshes and returns available times for bookings. Then, the user selects a booking time and enters their contact information. Once confirmed, show confirmation page, and return to the landing page. 
 - Issues discussed and raised. Allocated components/pages to individuals. 
 - Allocations are:
+
 Landing page cards: Kungeng
 Landing page above: Alex
 Make new page content: Brian
@@ -36,6 +37,7 @@ Booking - Times: Hassaan
 Booking - Details: Aditya
 Confirmation: George
 Edit Booking Pop up:  Chuyang
+
 - Decided upon Code Review pairs for when pull requests are being made. Brian is part of all pairs.
 George - Hassaan
 Chuyang - Aditya
