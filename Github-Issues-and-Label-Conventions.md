@@ -14,6 +14,9 @@ To contribute to this project, you need to learn about issues and labels, and ho
 6. Once a pull request is opened (referencing the issue that was worked on via a keyword such as "closes #3") and merged, the issue is automatically closed and has been completed
 7. Celebrate!
 
+#### What makes a good issue, and what should I look for while reviewing?
+Because issues are created using a template, you typically don't need to do much! The issue author has the responsibility to fill out the information required for the issue to be accepted. However,  
+
 #### Important Notes
 * Don't work on issues that aren't assigned to you.
 * Don't solve multiple issues at a time - consequentially, your PR should only reference one issue.
