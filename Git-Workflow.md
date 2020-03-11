@@ -1,9 +1,9 @@
 ## Git Workflow Step By Step Conventions:
-1. Fork the main repository (restaurant-manager) and make a local clone by doing the following: 
+1. Fork the main repository (git-brunching) and make a local clone by doing the following: 
 
    ```bash
    # 1. Clone your fork of the repo into the current directory
-   git clone https://github.com/<github-username>/restaurant-manager
+   git clone https://github.com/<github-username>/git-brunching
 
    # 2. Navigate to the your cloned directory
    cd <repo-name>
