@@ -1,7 +1,7 @@
 To contribute to this project, you need to learn about issues and labels, and how they're used to drive work in this project!
 
 # Issues
-#### Theres currently 3 types of issues:
+#### There are 3 types of issues
 * Feature requests - To request a feature being added to the project
 * Bug reports - To report a bug 
 * Misc Requests - A general purpose issue, but generally used to request changes to the project workflow, repo settings, or maintenance.
