@@ -15,7 +15,7 @@ To contribute to this project, you need to learn about issues and labels, and ho
 7. Celebrate!
 
 #### What makes a good issue, and what should I look for while reviewing?
-Because issues are created using a template, you typically don't need to do much! The issue author has the responsibility to fill out the information required for the issue to be accepted. However,  
+Because issues are created using a template, you typically don't need to do much! The issue author has the responsibility to fill out the information required for the issue to be accepted. However, you should check that the bugs are actually existing, and that the issue isn't currently duplicated.
 
 #### Important Notes
 * Don't work on issues that aren't assigned to you.
