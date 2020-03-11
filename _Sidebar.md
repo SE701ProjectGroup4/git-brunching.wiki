@@ -15,10 +15,10 @@
 ### Architecture
 #### Front End Structure
 * [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
-* [Booking Page](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page)
-* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
-* [Ordering Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
-* [View Order Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
+* [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page)
+* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
+* [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
+* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
 #### Back End Structure
 * [Architecture]()
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
