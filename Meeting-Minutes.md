@@ -61,8 +61,8 @@ Alex - Kungeng
 - git rebase vs git merge master. The two options were discussed and a collaborative decision was made to use git rebase.
 - Required API's for the bookings sprint were created. These include posting available booking times, creating a booking and managing a booking in the future
 - Two sub-teams were created and each assigned 4 API's to develop during the first sprint.  
-Team 1: Ahmad, Ming, Miles  
-Team 2: Grace, Jacob, Liam
+Team 1: Ahmad, Ming, Miles. Working on available booking times and user details.  
+Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 
 ### Aims for Next Meeting:
 - Each sub-team has completed the 4 API's assigned to their group and have a pull request in process
