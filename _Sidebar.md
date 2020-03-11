@@ -1,6 +1,6 @@
 ## Table of Contents
 ### Overview
-* [Home](https://github.com/SE701Group3/restaurant-manager/wiki)
+* [Home](https://github.com/SE701Group3/git-brunching/wiki)
 * [Code of Conduct](https://github.com/SE701Group3/git-brunching/wiki/Code-of-Conduct)
 * [Licensing]()
 
@@ -24,7 +24,7 @@
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
 
 ### Assignment Related Content
-* [Meeting Minutes](https://github.com/SE701Group3/restaurant-manager/wiki/Meeting-Minutes)
+* [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
 * [Team](https://github.com/SE701Group3/git-brunching/wiki/Team)
 
 ### Quick Links
