@@ -29,5 +29,4 @@ The most critical performance measures to test are:
 
 # 3. Features to be tested
 The following is a list of the areas to be focused on during testing of the application.
-[[https://drive.google.com/a/aucklanduni.ac.nz/file/d/1SA98oIW-ofSUdj-BRXAVQpu4gx0_cjTz/view?usp=sharing]]
 
