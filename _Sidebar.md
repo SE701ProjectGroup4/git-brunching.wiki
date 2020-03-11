@@ -5,6 +5,7 @@
 ### Contribution
 * [Getting started with contribution]()
 * [Github Issues and Label Conventions]()
+* [Branch Naming Conventions]()
 * [Git Workflow]()
 * [Github Pull Request Guide]()
 * [Coding Conventions]()
