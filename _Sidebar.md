@@ -1,6 +1,8 @@
 ## Table of Contents
 ### Overview
 * [Home](https://github.com/SE701Group3/restaurant-manager/wiki)
+* [Code of Conduct]()
+* [Licensing]()
 
 ### Contribution
 * [Getting started with contribution]()
