@@ -1,7 +1,7 @@
 ## Table of Contents
 ### Overview
 * [Home](https://github.com/SE701Group3/restaurant-manager/wiki)
-* [Code of Conduct]()
+* [Code of Conduct](https://github.com/SE701Group3/git-brunching/wiki/Code-of-Conduct)
 * [Licensing]()
 
 ### Contribution
