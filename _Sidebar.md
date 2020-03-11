@@ -4,7 +4,7 @@
 
 ### Contribution
 * [Getting started with contribution]()
-* [Github Issues and Label Conventions]()
+* [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Branch Naming Conventions]()
 * [Git Workflow]()
 * [Github Pull Request Guide]()
