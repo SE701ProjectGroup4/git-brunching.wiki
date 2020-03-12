@@ -10,6 +10,9 @@
 
    # 3. Assign the original repo to remote (name it "upstream")
    git remote add upstream https://github.com/<upstream-owner>/restaurant-manager
+
+   # 4. Check that you have correctly assigned 'upstream'
+   git remote -v  
    ```
 
 2. Update your local repository master with the most recent code from the main repository.
