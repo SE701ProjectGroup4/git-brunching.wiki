@@ -47,9 +47,9 @@ Alex - Kungeng
 - Each individual has completed their components and have a pull request in process
 - Each member will brainstorm for future developments
 
-
-
-
+  
+  
+  
 ## Back-End Team
 ### **Meeting 1: 10/03/2020**
 **Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore  
