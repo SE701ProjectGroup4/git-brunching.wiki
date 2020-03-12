@@ -69,7 +69,8 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Each member will complete a light brainstorm of the API's required for the second sprint surrounding ordering food with a booking
 
 
-### **Meeting 2: 11/03/2020**
+
+f### **Meeting 2: 11/03/2020**
 **Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore, Liam Caldwell  
 **Aim of Meeting:** Determine final structure for backend and get initial project up 
 
