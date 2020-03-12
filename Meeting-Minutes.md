@@ -68,4 +68,19 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Each sub-team has completed the 4 API's assigned to their group and have a pull request in process
 - Each member will complete a light brainstorm of the API's required for the second sprint surrounding ordering food with a booking
 
+
+### **Meeting 2: 11/03/2020**
+**Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore, Liam Caldwell  
+**Aim of Meeting:** Determine final structure for backend and get initial project up 
+
+### Main Points Discussed:
+- .net was proving extremely difficult to set up, so the change was made to instead use NodeJS
+- MongoDB or MySQL would be used for the database
+- A new repository was created, as the prior repository was in C# and did not have a clean commit and merge history
+- A new issue format was created, to ensure the same template was used for all teams
+
+### Aims for Next Meeting:
+- Have a database set up and connected to the backend
+- Have the first round of API's created: providing available times and creating bookings
+
 ## Testing Team
