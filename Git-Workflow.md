@@ -11,7 +11,7 @@
    # 3. Assign the original repo to remote (name it "upstream")
    git remote add upstream https://github.com/<upstream-owner>/restaurant-manager
 
-   # 4. Check that you have correctly assigned 'upstream'
+   # 4. Check that you've correctly assigned 'upstream' (should show origin as your local fork and upstream as this repo)
    git remote -v  
    ```
 
