@@ -1,5 +1,3 @@
-## Data Processing 
-
 ## Database Schema
 ### Entities
 * Restaurant: Contains details about the restaurant including its name
