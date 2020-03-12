@@ -5,7 +5,7 @@
 * [Licensing]()
 
 ### Contribution
-* [Getting started with contribution](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
+* [Getting Started [START HERE]](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
 * [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Branch Naming Conventions](https://github.com/SE701Group3/git-brunching/wiki/Branch-naming-conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
@@ -20,7 +20,7 @@
 * [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
 * [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
 #### Back End Structure
-* [Architecture]()
+* [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
 
 ### Assignment Related Content
