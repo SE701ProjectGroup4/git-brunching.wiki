@@ -9,8 +9,8 @@
 * [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Branch Naming Conventions](https://github.com/SE701Group3/git-brunching/wiki/Branch-naming-conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
-* [Github Pull Request Guide](https://github.com/SE701Group3/git-brunching/wiki/Github-Pull-Request-Guide)
 * [Coding Conventions](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
+* [Dev Environment Setup](https://github.com/SE701Group3/git-brunching/wiki/Dev-Environment-Setup)
 
 ### Architecture
 #### Front End Structure
