@@ -19,23 +19,23 @@ Issues provide a way to keep track of a unit of work, and ensure that the entire
 
 Labels identify where an issue is in its life cycle (ie; when it is pending review) and also allow you to sort by label in order to find issues that might suit your skill set.
 
-To familiarize yourself with how issues are used in Git Branching, head over to [this page](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions) to find out more!
+To familiarize yourself with how issues are used in Git Branching, head over to [**this page**](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions) to find out more!
 
 ***
 
 ### Git Workflow
 If you pick up a development issue, you're going to need to learn about the fork-and-pull method that we employ
 
-You can see an overview on how to fork and clone your own copy of the repository, what branch name conventions to use, and how to create a pull request [here.](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
+You can see an overview on how to fork and clone your own copy of the repository, what branch name conventions to use, and how to create a pull request [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 
 ***
 
 ### Development environment setup
 Once you've successfully created your own working branch, you'll need to perform a few extra steps in order to get your development environment up and running.
 
-You can view the full steps, as well as a few ready-to-use commands on [this page.](https://github.com/SE701Group3/git-brunching/wiki/Dev-Environment-Setup) 
+You can view the full steps, as well as a few ready-to-use commands on [**this page.**](https://github.com/SE701Group3/git-brunching/wiki/Dev-Environment-Setup) 
 
 ***
 
 ### Conventions
-To ensure that your code gets merged as quickly and with as little reviews as possible, we encourage you to have a look at our code conventions page found [here.](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
+To ensure that your code gets merged as quickly and with as little reviews as possible, we encourage you to have a look at our code conventions page found [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
