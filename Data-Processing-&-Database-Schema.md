@@ -1,3 +1,9 @@
+## Cloud SQL
+### Set up
+Cloud SQL is used to store data in a relational database. To be able to connect to the database, add the database credentials to a '.env' file and add this to /backend.
+
+The database stores information regarding the restaurants, users and reservations. The Express backend provides APIs to access and add to database tables.
+
 ## Database Schema
 ### Entities
 * Restaurant: Contains details about the restaurant including its name
