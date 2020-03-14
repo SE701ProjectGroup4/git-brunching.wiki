@@ -4,12 +4,12 @@ The next thing you need to do is set up your dev environment in order to be able
 
 As the front and backend of this application are developed in javascript, the primary tool that youll need to install is Node.js, a dependency manager for JavaScript projects. We reccomend downloading the LTS version of node from [here.](https://nodejs.org/en/)
 
-## Installing dependencies
+# Installing dependencies
 Once you've downloaded node, you'll need to install all of the required libraries by using `npm i` in both the frontend and backend folders on your chosen command line tool.
 
 Once you've got these modules installed, you're all set up!
 
-## Running the backend
+# Running the Backend
 
 All of these commands should be run at the ./backend directory
 #### Production
@@ -48,7 +48,7 @@ All of these commands should be run at the ./backend directory
 Before making a pull request. Please ensure your code passes all tests and linting.  
 Prettier is an optional extension for most common IDE's. This will help with formatting/linting as you code.
 
-## Running the front end
+# Running the Frontend
 
 #### Development
 To start the frontend, you'll only need to run `npm run start` at the ./frontend directory.
