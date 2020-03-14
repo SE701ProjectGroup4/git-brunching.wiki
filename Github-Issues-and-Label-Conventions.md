@@ -36,3 +36,5 @@ There's 11 types of labels, and understanding them is important to know what typ
 9. wont-fix - The issue is low priority and won't be worked on.
 10. ci/cd - The issue details a request for ci/cd changes
 11. URGENT - The issue is urgent and needs to be reviewed/worked on as soon as possible.
+12. testing - test automation tasks.
+13. t_bug - test automation related issue.
