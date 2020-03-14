@@ -53,4 +53,5 @@ Prettier is an optional extension for most common IDE's. This will help with for
 #### Development
 To start the frontend, you'll only need to run `npm run start` at the ./frontend directory.
 
+#### Linting
 You can also run `npm run lint` to see all code style issues. See [Airbnb style guide.](https://github.com/airbnb/javascript)
