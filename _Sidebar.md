@@ -20,6 +20,9 @@
 #### Back End Structure
 * [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
+#### Testing
+* [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
+* [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
 
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
