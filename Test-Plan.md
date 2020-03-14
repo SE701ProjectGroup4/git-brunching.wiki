@@ -35,7 +35,10 @@ The following is a list of the areas to be focused on during testing of the appl
 The following is a list of the areas that will not be specifically addressed.
 * TBD
 
-# 5. Process Overview
+# 5. Test Automation Framework
+The framework will setup base on Cypress, version 4.1.0
+
+# 6. Process Overview
 The following represents the overall flow of the testing process:
 1. Identify the requirements to be tested. All test cases shall be derived base on requirements and design.
 2. Test data and test case reviewing to ensure that the test module has been fully tested and test data and test case suit 
