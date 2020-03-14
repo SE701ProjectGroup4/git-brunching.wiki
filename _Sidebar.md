@@ -1,11 +1,10 @@
-## Table of Contents
 ### Overview
 * [Home](https://github.com/SE701Group3/git-brunching/wiki)
 * [Code of Conduct](https://github.com/SE701Group3/git-brunching/wiki/Code-of-Conduct)
 * [Licensing]()
 
 ### Contribution
-* [* **Getting Started** *](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
+* [_**Getting Started**_](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
 * [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Branch Naming Conventions](https://github.com/SE701Group3/git-brunching/wiki/Branch-naming-conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
