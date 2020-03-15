@@ -11,16 +11,17 @@
 * [Dev Environment Setup & Guide](https://github.com/SE701Group3/git-brunching/wiki/Setting-up-and-working-on-your-development-environment.)
 
 ### Architecture
-#### Front End Structure
+#### Front End Architecture
 * [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
 * [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page)
 * [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 * [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
 * [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
-#### Back End Structure
+#### Back End Architecture
 * [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
+#### Database Architecture
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
-#### Testing
+#### Testing Architecture
 * [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
 * [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
 
