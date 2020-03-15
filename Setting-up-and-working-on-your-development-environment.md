@@ -12,4 +12,6 @@ In the backend, create a .env file containing:
 ```DB_HOST=<Database IP found on Google SQL Overview>
 DB_DATABASE=<database name>
 DB_USER=<username>
-DB_PASS=<password>```
+DB_PASS=<password>
+
+as
