@@ -1,24 +1,25 @@
 You've just forked the main repository, you've set up a working branch and you're ready to start development. (Well, you should be if you've followed the [git workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow))
 
-The next thing you need to do is set up your dev environment in order to be able to view the web app and run tests.
+The next thing you need to do is set up your dev environment in order to be able to view the web app and run tests. You're also going to have to get familiar with the architecture of the system in order to know where to go to add new functionality/fix bogs.
 
-As the front and backend of this application are developed in javascript, the primary tool that youll need to install is Node.js, a dependency manager for JavaScript projects. We reccomend downloading the LTS version of node from [here.](https://nodejs.org/en/)
+There are four main components that you'll have to familiarize yourself with:
+1. The database
+2. The backend
+3. The frontend
+4. Running tests
 
-# Installing dependencies
-Once you've downloaded node, you'll need to install all of the required libraries by using `npm i` in both the frontend and backend folders on your chosen command line tool.
+We recommend following the order in the document as each module in the list depends on the previous one.
 
-Once you've got these modules installed, you're all set up!
+# Setting up the database
 
-# Running the Backend
+# Setting up and working on the backend
 
-All of these commands should be run at the ./backend directory
-#### Production
+### Dependencies
+The backend of this application is developed in Javascript, so the primary tool that you'll need to install is Node.js, a dependency manager for JavaScript projects. We have included a link to Node at the bottom of this document. You can verify your npm installation by running `$ npm -v` in your chosen CLI.
 
-`$ npm start`
+To install all of the project dependencies you will need to run `$ npm i` in the /backend subfolder on your chosen CLI.
 
-- This will build then run the project for production.
-- The connection address will be displayed in the console.
-
+### Running the backend 
 #### Development
 
 `$ npm run dev`
@@ -27,11 +28,26 @@ All of these commands should be run at the ./backend directory
 - Nodemon will monitor the project files and automatically restart the server whenever new changes are saved.
 - The connection address will be displayed in the console.
 
-#### Testing
+#### Production
+
+`$ npm start`
+
+- This will build then run the project for production.
+- The connection address will be displayed in the console.
+- If you're a contributor, you probably won't need to use this!
+
+#### Tests
 
 `$ npm run test`
 
 - Run all unit tests and display a report.
+
+Note. Before running any tests:
+
+1. Change the `mock` flag in config.js to true.
+2. In another terminal, start an instance of the API for the tests to connect to.
+   - This can be done using either `$ npm start` or `$ npm run dev`.
+3. Start the tests using `$ npm run test`
 
 #### Linting
 
@@ -48,10 +64,22 @@ All of these commands should be run at the ./backend directory
 Before making a pull request. Please ensure your code passes all tests and linting.  
 Prettier is an optional extension for most common IDE's. This will help with formatting/linting as you code.
 
-# Running the Frontend
+#### Common Run Errors
 
-#### Development
-To start the frontend, you'll only need to run `npm run start` at the ./frontend directory.
+- `Error: listen EADDRINUSE: address already in use <address>` - This is likely due to a nodemon leaving a background instance of node running.  
+   A guide to killing background node instances can be found [here](https://stackoverflow.com/a/14790921/10377254)
+- `Error connecting: Error: connect ECONNNREFUSED 127.0.0.1:3306
+	at TCPConnectWrap.afterConnect [as oncomplete](net.js:1137:16)
+	.....` - You haven't set up the database, or you haven't given your IP permission to access it.
 
-#### Linting
-You can also run `npm run lint` to see all code style issues. See [Airbnb style guide.](https://github.com/airbnb/javascript)
+---
+
+# Setting up and working on the front end
+
+
+# Setting up and running the testing suite
+
+
+# Links
+* Downloading Node - https://nodejs.org/en/
+*
