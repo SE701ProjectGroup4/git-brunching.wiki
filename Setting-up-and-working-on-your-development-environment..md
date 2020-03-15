@@ -69,7 +69,9 @@ Prettier is an optional extension for most common IDE's. This will help with for
 - `Error: listen EADDRINUSE: address already in use <address>` - This is likely due to a nodemon leaving a background instance of node running.  
    A guide to killing background node instances can be found [here](https://stackoverflow.com/a/14790921/10377254)
 - `Error connecting: Error: connect ECONNNREFUSED 127.0.0.1:3306
+
 	at TCPConnectWrap.afterConnect [as oncomplete](net.js:1137:16)
+
 	.....` - You haven't set up the database, or you haven't given your IP permission to access it.
 
 ---
