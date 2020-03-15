@@ -13,5 +13,4 @@ In the backend, create a .env file containing:
 DB_DATABASE=<database name>
 DB_USER=<username>
 DB_PASS=<password>
-
-as
+```
