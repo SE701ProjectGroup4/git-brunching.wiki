@@ -7,6 +7,7 @@ You should note that development isn't the only way that you can contribute towa
 2. Review issues to ensure they contain enough information to begin work on.
 3. Contribute towards the project wiki.
 4. Perform code reviews for pull requests.
+5. Create test cases
 
 However you decide to contribute, you should read through the rest of this document to familiarize yourself with the workflow.
 
