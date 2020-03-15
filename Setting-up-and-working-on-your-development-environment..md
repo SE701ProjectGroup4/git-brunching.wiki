@@ -10,9 +10,10 @@ There are four main components that you'll have to familiarize yourself with:
 
 We recommend following the order in the document as each module in the list depends on the previous one.
 
-# Setting up the database
+# Setting up the *Database*
+**williams docs go here**
 
-# Setting up and working on the backend
+# Setting up and working on the *Backend*
 
 ## Dependencies
 The backend of this application is developed in Javascript, so the primary tool that you'll need to install is Node.js, a dependency manager for JavaScript projects. We have included a link to Node at the bottom of this document. You can verify your npm installation by running `$ npm -v` in your chosen CLI.
@@ -72,21 +73,40 @@ Prettier is an optional extension for most common IDE's. This will help with for
 	at TCPConnectWrap.afterConnect [as oncomplete](net.js:1137:16)
 	.....` - You haven't set up the database, or you haven't given your IP permission to access it.
 
-## Contributing to the backend
+## Contributing to the Backend
 ....
 
-# Setting up and working on the front end
+# Setting up and working on the *Front end*
 
 ## Dependencies
-The frontend of this application is developed in Javascript, so the primary tool that you'll need to install is Node.js, a dependency manager for JavaScript projects. We have included a link to Node at the bottom of this document. You can verify your npm installation by running `$ npm -v` in your chosen CLI.
-
-To install all of the project dependencies you will need to run `$ npm i` in the /backend subfolder on your chosen CLI.
+Like the backend, the front end is coded in Javascript. We'll use `$ npm i` in the /frontend directory to once again install all necessary libraries. 
 
 ## Running the frontend
+#### Development
+
+`$ npm run start`
+
+- This will build the project for development use.
+- A page will be opened in your default browser, displaying the react app.
+
+#### Linting
+
+`$ npm run lint`
+
+- This will inspect all files and report any linting issues.
+- This project follows the popular [Airbnb style guide.](https://github.com/airbnb/javascript)
+
+`$ npm run lintfix`
+
+- Attempts to autofix any linting violations.  
+  \*Note. This may not be able to fix everything. Which means you will need to manually fix them.
+
+Before making a pull request. Please ensure your code passes all tests and linting.  
+Prettier is an optional extension for most common IDE's. This will help with formatting/linting as you code.
 
 ## Contributing to the frontend
 
-# Setting up and running the testing suite
+# Setting up and running the *Testing Suite*
 ## Dependencies
 
 ## Running the test suite
