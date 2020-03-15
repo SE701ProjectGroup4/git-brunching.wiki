@@ -31,6 +31,8 @@ DB_PASS=<password>
 ## Modifying the database
 Connect to the database with a database editor such as MySQL Workbench to edit database tables.
 
+***
+
 # Setting up and working on the *Backend*
 
 ## Dependencies
@@ -94,6 +96,8 @@ Prettier is an optional extension for most common IDE's. This will help with for
 ## Contributing to the Backend
 ....
 
+***
+
 # Setting up and working on the *Front end*
 
 ## Dependencies
@@ -123,6 +127,8 @@ Before making a pull request. Please ensure your code passes all tests and linti
 Prettier is an optional extension for most common IDE's. This will help with formatting/linting as you code.
 
 ## Contributing to the frontend
+
+***
 
 # Setting up and running the *Testing Suite*
 ## Dependencies
