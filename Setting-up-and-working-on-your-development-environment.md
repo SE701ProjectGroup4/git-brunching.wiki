@@ -8,7 +8,7 @@ There are four main components that you'll have to familiarize yourself with:
 3. The frontend
 4. Running tests
 
-We recommend following the order in the document as each module in the list depends on the previous one.
+We recommend following the order in the document as each module in the list depends on the previous one. Whenever you're testing the backend, you're going to need to make sure that your database is up and running. When you're testing your frontend, you're going to need both the database and backend running.
 
 # Setting up the *Database*
 ## Initialization
