@@ -82,4 +82,18 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Have a database set up and connected to the backend
 - Have the first round of API's created: providing available times and creating bookings
 
-## Testing Team
+## Testing Team  
+### **Meeting 1: 12/03/2020**
+**Present Members:** Lin Shi, Summer Ren, Elliot Warner  
+**Condolences:** Rajan Gupta
+
+**Aim of Meeting:** Discuss testing plan and framework
+
+### Main Points Discussed:
+- Cypress is to be the testing framework used. Jest was mentioned, but is not suitable for end-to-end testing.
+- Confirmed what functionality will be implemented by the front end.   
+- Brainstormed some initial test cases for the booking feature. 
+- Discussed git flow
+
+### To do:
+- Produce a test plan
