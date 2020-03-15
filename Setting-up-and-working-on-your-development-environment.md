@@ -9,7 +9,7 @@ Connect to the database with a database editor such as MySQL Workbench to edit d
 
 In the backend, create a .env file containing:
 
-> DB_HOST=<Database IP found on Google SQL Overview>
-> DB_DATABASE=<database name>
-> DB_USER=<username>
-> DB_PASS=<password>
+```DB_HOST=<Database IP found on Google SQL Overview>
+DB_DATABASE=<database name>
+DB_USER=<username>
+DB_PASS=<password>```
