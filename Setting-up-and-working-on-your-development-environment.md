@@ -94,7 +94,26 @@ Prettier is an optional extension for most common IDE's. This will help with for
 	.....` - You haven't set up the database, or you haven't given your IP permission to access it.
 
 ## Contributing to the Backend
-....
+#### Creating a new enpoint
+Create a new file in the 'routes' folder. The file name should reflect the endpoint.
+
+All routes should start with:
+`import express from 'express';`
+`const router = express.Router();`
+
+Keep all GET, POST, PATCH and DELETE methods inside this one folder
+
+Export the new route with:
+`export default router;`
+at the end of the file.
+
+There is an example 'exampleEndpoint.js' to refer to.
+
+#### Mounting the endpoint
+Import your new endpoint into app.js. This should be done under the // Routes comment by using:
+import <endpointName> from './routes/<endpointFileName>';
+Under the // Inject all routes comment, add your new endpoint to the app.
+app.use('/<url/path/to/call/endpoint>', <endpointName>);
 
 ***
 
