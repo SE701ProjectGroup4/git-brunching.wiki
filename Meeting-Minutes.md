@@ -83,7 +83,7 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Have the first round of API's created: providing available times and creating bookings
 
 ## Testing Team  
-### **Meeting 1: 12/03/2020**
+### **Meeting 1: 09/03/2020**
 **Present Members:** Lin Shi, Summer Ren, Elliot Warner  
 **Condolences:** Rajan Gupta
 
@@ -97,3 +97,19 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 
 ### To do:
 - Produce a test plan
+
+
+### **Meeting 2: 12/03/2020**
+**Present Members:** Lin Shi, Summer Ren, Elliot Warner  
+**Condolences:** Rajan Gupta
+
+**Aim of Meeting:** Test team Catch up meeting
+
+### Main Points Discussed:
+- Discussion what we are missing in test plan document
+- How to set up the test framework
+- What documents we can use for design test cases
+
+### To do:
+- Produce a test plan - Done
+- Setup test framework
