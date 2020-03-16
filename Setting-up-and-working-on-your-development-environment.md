@@ -158,11 +158,23 @@ Prettier is an optional extension for most common IDE's. This will help with for
 
 # Setting up and running the *Testing Suite*
 ## Dependencies
+Use `$ npm i` in both the /frontend and /backend directories to set up the necessary dependencies.
+
+Testing is done using [Cypress](https://www.cypress.io/).
+In the /frontend folder we'll run `$ npm install cypress` to download install the latest cypress.
 
 ## Running the test suite
+Firstly, run `$ npm run start` in /frontend which, like above, will build the project for development use.
+
+Then in a new CLI we'll navigate to /testing and run `$ npx cypress open`to launch the Cypress test runner.
+
+From the test runner we can click on any of the integration tests. These will open in a new browser window fully automated by cypress. Browser can be changed in the top right of the test runner. 
+
+For further usage of the test runner, see the Cypress Documentation
+
 
 ## Contributing to the test suite
 
 # Links
 * Downloading Node - https://nodejs.org/en/
-*
+* Cypress - https://www.cypress.io/
