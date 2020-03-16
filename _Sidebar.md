@@ -14,7 +14,7 @@
 #### Front End Architecture
 * [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
 * [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page---Guests-and-Date)
-* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page----Times)
+* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page-Times)
 * [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Customer-Details-Page)
 * [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 #### Back End Architecture
