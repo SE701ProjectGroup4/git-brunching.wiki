@@ -47,7 +47,35 @@ Alex - Kungeng
 - Each individual has completed their components and have a pull request in process
 - Each member will brainstorm for future developments
 
+### **Meeting 2: 16/03/2020**
+**Present Members:** Brian Nguyen, George McErlean, Hassaan Mirza, Kungeng Wu
+**Condolences:** Chuyang Chen, Aditya Krishnan
+**Aim of Meeting:** Work on logos and finishing up on unresolved pull requests
+
+### Main Points Discussed:
+ - Logos to be used for makeshift restaurants Nandoz and KCF developed and pushed to the repo
+ - Pull request for getting buttons to change colors depending on if they're selected or not was worked on
+ - Styling of the website for the Wednesday demo
+
+### Aims for Next Meeting:
+- Complete pull request for buttons
+- Complete pull request for confirmation page
+- Complete styling for landing page and make it a pull request
   
+### **Meeting 3: 16/03/2020**
+**Present Members:** Brian Nguyen, George McErlean, Hassaan Mirza
+**Aim of Meeting:** Complete work so far and meet with back-end team to discuss future work
+
+### Main Points Discussed:
+- Met with back-end team to go over the state of database and APIs
+- Shared look at and discussed the current state of front-end and future work
+- Completed pull requests for buttons, confirmation page, and newly styled landing page
+
+### Aims for Next Meeting- Presentation on 18/03/20:
+- Continue styling front-end for demo
+- Allocate two members to speak in the presentation on behalf of the front-end team
+- Proceed with integration from front-end to back-end, full functionality
+
 ## Back-End Team
 ### **Meeting 1: 10/03/2020**
 **Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore  
