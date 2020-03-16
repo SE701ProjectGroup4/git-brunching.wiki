@@ -127,3 +127,22 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 ### To do:
 - Produce a test plan - Done
 - Setup test framework
+
+
+### **Meeting 3: 14/03/2020**
+**Present Members:** Lin Shi, Summer Ren, Elliot Warner, Nidhinesh Nand, Liam Caldwell
+
+**Aim of Meeting:** Test team Catch up meeting
+
+### Main Points Discussed:
+- Discussion what the plan for CI pipeline
+- Fix test framework issue
+- Test case design
+
+### To do:
+- Produce a test plan - Done
+- Setup test framework - Done
+- Produce test case template - Done
+- Fill automation test case for navigation - Done
+- Raise Issues
+- Test Case design
