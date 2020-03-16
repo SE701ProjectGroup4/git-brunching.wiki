@@ -17,5 +17,5 @@ Request you device's public IP to be added on the server. This can be done on th
 * Reservation: Contains details about a reservation made by a user for a restaurant including user details, restaurant, and reservation time
 * User: Contains details about the user who made the reservation. This cannot exist without a single reservation. 
 
-![restaurant_db_schema](https://user-images.githubusercontent.com/38741874/76693348-47a96e80-66c8-11ea-8a9d-a6100b969ba8.png)
+![Restaurant DB Schema](https://user-images.githubusercontent.com/48301693/76732905-9805f680-67c4-11ea-9982-924fff10967b.png)
 ![DB Schema for Sprint 1](https://i.ibb.co/fnHzcfX/dbschema-10032020.jpg)
