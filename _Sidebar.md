@@ -31,3 +31,4 @@
 
 ### Quick Links
 * [Slack](https://app.slack.com/client/TUD29LSNP/CUQGKU3B7)
+* Git Commands
