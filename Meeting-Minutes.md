@@ -82,6 +82,20 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Have a database set up and connected to the backend
 - Have the first round of API's created: providing available times and creating bookings
 
+### **Meeting 3: 16/03/2020**
+**Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore, Liam Caldwell  
+**Aim of Meeting:** Discuss current state of required API's and final steps before demonstration
+
+### Main Points Discussed:
+- All fundamental endpoints have been developed, reviewed and merged into master apart from one. This is the endpoint to return the available times for a specific restaurant and date. 
+- The front-end team was notified that these endpoints are available, allowing them to link their functionality with the related calls.
+- Restaurant ID needs to be auto-incremented, as currently front-end provides an ID, with no knowledge of those already occupied. This will require structure changes in the DB to ensure all keys are correctly linked.
+- The key points for the demo will be the landing page, selecting a restaurant and successfully creating a booking.
+
+### Aims for Next Meeting - Presentation on 18/03/20:
+- Allocated 2 members to speak on behalf of the backend team.
+- Have all fundamental API's developed, reviewed, merged and interacting with the frontend.
+
 ## Testing Team  
 ### **Meeting 1: 09/03/2020**
 **Present Members:** Lin Shi, Summer Ren, Elliot Warner  
