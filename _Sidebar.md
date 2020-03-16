@@ -1,7 +1,7 @@
 ### Overview
 * [Home](https://github.com/SE701Group3/git-brunching/wiki)
 * [Code of Conduct](https://github.com/SE701Group3/git-brunching/wiki/Code-of-Conduct)
-* [Licensing]()
+* [Licensing](https://github.com/SE701Group3/git-brunching/wiki/Licensing)
 
 ### Contribution
 * [_**Getting Started**_](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
@@ -13,10 +13,10 @@
 ### Architecture
 #### Front End Architecture
 * [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
-* [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page)
-* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
-* [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Ordering-Page)
-* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/View-Order-Page)
+* [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page---Guests-and-Date)
+* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page----Times)
+* [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Customer-Details-Page)
+* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 #### Back End Architecture
 * [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
 #### Database Architecture
@@ -31,4 +31,4 @@
 
 ### Quick Links
 * [Slack](https://app.slack.com/client/TUD29LSNP/CUQGKU3B7)
-* [Git Commands](https://github.com/SE701Group3/git-brunching/wiki/Git-Commands)
+* Git Commands
