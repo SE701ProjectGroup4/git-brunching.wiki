@@ -49,7 +49,8 @@
    git push origin feature/{feature-desc}
    ```
 
-8. Create the Pull Request from the main repository - 
+8. Create the Pull Request - 
+    * On the "Pull Requests" tab of the main repository, open a pr from `youruser:feature/example-branch" => `SE071Group3:master`
     * The pull request should have a title that summarizes the changes. 
     * The body should provide more details about what changes have been made and should reference the number of the associated issue,  eg  "Fixed synchronization issue. closes #123".
     * The title of the pull request should not just reference the issue number. It should succinctly describe the actual changes. 
