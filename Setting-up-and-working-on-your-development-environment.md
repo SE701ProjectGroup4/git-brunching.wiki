@@ -36,7 +36,7 @@ Connect to the database with a database editor such as MySQL Workbench to edit d
 # Setting up and working on the *Backend*
 
 ## Dependencies
-The backend of this application is developed in Javascript, so the primary tool that you'll need to install is Node.js, a dependency manager for JavaScript projects. We have included a link to Node at the bottom of this document. You can verify your npm installation by running `$ npm -v` in your chosen CLI.
+The backend of this application is developed in Javascript, so the primary tool that you'll need to install is npm.js, a dependency manager for JavaScript projects. We have included a link to npm (which comes with Node.js) at the bottom of this document. You can verify your npm installation by running `$ npm -v` in your chosen CLI.
 
 To install all of the project dependencies you will need to run `$ npm i` in the /backend subfolder on your chosen CLI.
 
