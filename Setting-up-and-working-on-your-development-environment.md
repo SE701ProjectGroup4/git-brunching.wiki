@@ -175,6 +175,14 @@ For further usage of the test runner, see the Cypress Documentation
 
 
 ## Contributing to the test suite
+All test files are located in /testing/cypress/integration. When creating a file, use an appropriate name `<testname>.spec.js`
+
+Documentation for the commands you can use is found on the Cypress website.
+
+### Notes
+* Make sure to reference the webpage with `localhost:3000` and not your local ip as this will break it for other users
+* Separate tests where needed and give them appropriate names to make debugging with the test runner easier
+
 
 # Links
 * Downloading Node - https://nodejs.org/en/
