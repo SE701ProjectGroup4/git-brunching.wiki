@@ -48,6 +48,7 @@ To install all of the project dependencies you will need to run `$ npm i` in the
 - This will build the project for development use.
 - Nodemon will monitor the project files and automatically restart the server whenever new changes are saved.
 - The connection address will be displayed in the console.
+- This will also run the API swagger docs. To see them the URL is: http://localhost:3001/api-docs/
 
 #### Production
 
