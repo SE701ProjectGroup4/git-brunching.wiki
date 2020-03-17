@@ -24,6 +24,7 @@
 #### Testing Architecture
 * [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
 * [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
+* [Test Case Design](https://github.com/SE701Group3/git-brunching/wiki/Test-Case-Design)
 
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
