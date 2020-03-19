@@ -33,7 +33,6 @@ DB_PASS=<password>
 ## Initializing the database with data
 We've exported one of our testing databases into an sql script that sets up any tables, as well as creates some dummy data to use for testing the application. This can be [found here](https://gist.github.com/MingChen91/1abe6f71bf7ca4ebed27db0429875a46?fbclid=IwAR09e0aQSL-_ui1hE7Nqfvn7d95zuFbx9tJuhvFRZooIIGsqkXUDRCHYYMI)
 
-***
 
 # Setting up and working on the *Backend*
 
@@ -125,7 +124,7 @@ Prettier is an optional extension for most common IDE's. This will help with for
   ```javascript
   app.use('/<url/path/to/call/endpoint>', <endpointName>);
   ```
-***
+
 
 # Setting up and working on the *Front end*
 
@@ -157,7 +156,6 @@ Prettier is an optional extension for most common IDE's. This will help with for
 
 ## Contributing to the frontend
 
-***
 
 # Setting up and running the *Testing Suite*
 ## Dependencies
