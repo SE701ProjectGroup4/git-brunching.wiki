@@ -11,8 +11,10 @@ There are four main components that you'll have to familiarize yourself with:
 We recommend following the order in the document as each module in the list depends on the previous one. Whenever you're testing the backend, you're going to need to make sure that your database is up and running. When you're testing your frontend, you're going to need both the database and backend running.
 
 # Setting up the *Database*
-## Initialization
-To set up the Cloud SQL database:
+## Creation
+This project uses MySql. MySql is a relational database management system, and can be downloaded [here.](https://dev.mysql.com/downloads/mysql/)
+
+During development, we chose to use CloudSQL as it is free and easy to set up. Google has extensive documentation [here](https://cloud.google.com/sql/docs/mysql) but a general overview of the process looks like:
 
 1.  Create a MySQL instance via the Google Cloud console
 2.  Create a database
@@ -28,8 +30,8 @@ DB_USER=<username>
 DB_PASS=<password>
 ```
 
-## Modifying the database
-Connect to the database with a database editor such as MySQL Workbench to edit database tables.
+## Initializing the database with data
+We've exported one of our testing databases into an sql script that sets up any tables, as well as creates some dummy data to use for testing the application. This can be [found here](https://gist.github.com/MingChen91/1abe6f71bf7ca4ebed27db0429875a46?fbclid=IwAR09e0aQSL-_ui1hE7Nqfvn7d95zuFbx9tJuhvFRZooIIGsqkXUDRCHYYMI)
 
 ***
 
