@@ -11,9 +11,7 @@ You should note that development isn't the only way that you can contribute towa
 
 However you decide to contribute, you should read through the rest of this document to familiarize yourself with the workflow.
 
-***
-
-### Issues and Labels
+## Issues and Labels
 The first thing you're going to want to familiarize yourself with is issues and labels.
 
 Issues provide a way to keep track of a unit of work, and ensure that the entire development process can be logged, tracked and moved along.
@@ -22,21 +20,15 @@ Labels identify where an issue is in its life cycle (ie; when it is pending revi
 
 To familiarize yourself with how issues are used in Git Branching, head over to [**this page**](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions) to find out more!
 
-***
-
-### Git Workflow
+## Git Workflow
 If you pick up a development issue, you're going to need to learn about the fork-and-pull method that we employ
 
 You can see an overview on how to fork and clone your own copy of the repository, what branch name conventions to use, and how to create a pull request [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 
-***
-
-### Development environment setup
+## Development environment setup
 Once you've successfully created your own working branch, you'll need to perform a few extra steps in order to get your development environment up and running.
 
 You can view the full steps, as well as some tips on how to properly contribute towards the project on [**this page.**](https://github.com/SE701Group3/git-brunching/wiki/Setting-up-and-working-on-your-development-environment) 
 
-***
-
-### Conventions
+## Conventions
 To ensure that your code gets merged as quickly and with as little reviews as possible, we encourage you to have a look at our code conventions page found [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
