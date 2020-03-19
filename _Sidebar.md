@@ -3,6 +3,8 @@
 * [Code of Conduct](https://github.com/SE701Group3/git-brunching/wiki/Code-of-Conduct)
 * [Licensing](https://github.com/SE701Group3/git-brunching/wiki/Licensing)
 
+*** 
+
 ### Contribution
 * [_**Getting Started**_](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
 * [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
