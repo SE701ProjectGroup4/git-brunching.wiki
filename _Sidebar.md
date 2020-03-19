@@ -7,7 +7,7 @@
 
 ### Contribution
 * [_**Getting Started**_](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
-* [Setup Guide](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
+* [Development Environment](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
 * [Coding Conventions](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
 * [Github Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
