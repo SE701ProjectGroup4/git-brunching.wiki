@@ -1,4 +1,4 @@
-_🌿Git Brunching🌿 is an Open Source Friendly project!_
+**_🌿Git Brunching🌿 is an Open Source Friendly project!_**
 
 To ensure that work is carried out in a manageable way, we've established a development process that starts from creating or accepting an issue all the way through to getting a pull request merged! Below you'll find a brief overview of the contribution process, as well as links to more detailed pages.
 
