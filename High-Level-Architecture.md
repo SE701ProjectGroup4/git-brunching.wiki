@@ -2,7 +2,7 @@ Git-brunching is a client-side rendering web-app developed with NodeJS backend a
 
 ![BEArchitecture](https://user-images.githubusercontent.com/48301204/77025467-109fc980-69f6-11ea-9d1b-f1990eb1668d.jpg)
 
-Cloud SQL hosts the database for the compiled web application. Where the user's activity on the web-app will trigger communication between the application and Cloud SQL. Activities such as getting a list of restaurants, available times, or booking will send requests to Cloud SQL and the appropriate response will be sent back. 
+Cloud SQL hosts the database for the compiled web application. The user's activity on the web-app will trigger communication between the application and Cloud SQL. Activities such as getting a list of restaurants, available times, or booking will send requests to Cloud SQL and the appropriate response will be sent back. 
 
 ### Storage
 The overall functionality of the website is driven by the pre-input restaurant data, the number of tables and available open times they specify, as well as the reservations users create. 
