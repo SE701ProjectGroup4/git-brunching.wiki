@@ -16,8 +16,7 @@
 
 ### Architecture
 #### Back End Architecture
-* [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
-* [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
+* [High-Level Architecture & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture-&-Database-Schema)
 #### Testing Architecture
 * [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
 * [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
