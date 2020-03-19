@@ -2,6 +2,7 @@
 A section on how Brian used React Routers to connect everything and how he got it hosted
 
 ![](./images/landing_page_mock.png)
+![landing_page_mock](https://user-images.githubusercontent.com/41189871/77064000-82523480-6a43-11ea-8f89-ea52766e2436.PNG)
 
 ## Landing Page
 The Git Brunching landing page will take the user to an icon display of restaurants subscribed to the website's booking management service. allow the user to see the Menu by clicking on a dropdown icon. As of right now, the only restaurant that the user will be able to click on (and thus, book for) is Nandoz. There is a plan to have a search bar in the top part of the page, which exists to search for different restaurants. As of now, the only restaurant they get is Nandoz. Clicking onto the icon for Nandoz (likely to be an Item Card in Material-UI) will lead them to the booking page for the restaurant. In the top right corner of the page will be an Edit Booking button. Clicking on it will result in a pop-up, asking for your booking code. Submitting this will give another modal popup with a summary of your booking, with date, time, and seats. This will also have an Edit button at the bottom, clicking which will lead you to the Booking page.
