@@ -21,8 +21,8 @@
 * [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
 * [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
 * [Test Case Design](https://github.com/SE701Group3/git-brunching/wiki/Test-Case-Design)
-#### Front End Pages
-* [High Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-View---Front-End)
+#### Front End Architecture
+* [Product Overview](https://github.com/SE701Group3/git-brunching/wiki/High-Level-View---Front-End)
 * [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
 * [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page---Guests-and-Date)
 * [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page-Times)
