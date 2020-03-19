@@ -11,7 +11,6 @@
 * [Coding Conventions](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
 * [Github Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
-* [Working on dev environment](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
 
 ***
 
