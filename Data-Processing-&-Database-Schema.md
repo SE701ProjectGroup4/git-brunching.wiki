@@ -13,7 +13,3 @@ Git-Brunching is a client-side rendering web-app developed with NodeJS backend a
 * User: Contains details about the user who made the reservation. This cannot exist without a single reservation. 
 
 ![Restaurant DB Schema](https://user-images.githubusercontent.com/48301693/76732905-9805f680-67c4-11ea-9982-924fff10967b.png)
-
-[DB schema diagram](https://dbdiagram.io/d/5e6b61044495b02c3b88336e)
-
-![DB Schema for Sprint 1](https://i.ibb.co/fnHzcfX/dbschema-10032020.jpg)
