@@ -1,12 +1,16 @@
 ## Web-Front Setup
 A section on how Brian used React Routers to connect everything and how he got it hosted
 
+![](./images/landing_page_mock.png)
+
 ## Landing Page
 The Git Brunching landing page will take the user to an icon display of restaurants subscribed to the website's booking management service. allow the user to see the Menu by clicking on a dropdown icon. As of right now, the only restaurant that the user will be able to click on (and thus, book for) is Nandoz. There is a plan to have a search bar in the top part of the page, which exists to search for different restaurants. As of now, the only restaurant they get is Nandoz. Clicking onto the icon for Nandoz (likely to be an Item Card in Material-UI) will lead them to the booking page for the restaurant. In the top right corner of the page will be an Edit Booking button. Clicking on it will result in a pop-up, asking for your booking code. Submitting this will give another modal popup with a summary of your booking, with date, time, and seats. This will also have an Edit button at the bottom, clicking which will lead you to the Booking page.
 
 ![](./images/Paper.Restaurant_app.2.png)
 
 ## Booking Page
+
+![](./images/booking_page.png)
 
 Once the client has selected Nandoz as the restaurant they wish to book t, they will be taken to this page, which is the first step of the booking process. The layout of this stage was done in a similar fashion to Dominos. The content of the page will be on a square shaped layout, superimposed on a warm background. There will be a progress bar at the top of the page, underneath the header. This will also function in a similar manner to a navigation bar. The decided upon flow at the moment is Booking-Guests and Dates-> Booking:Times->Customer Details->Booking Confirmation.
 They will enter in their preferred date for the meal as well as the number of seats they require. Once they click Next, they will be taken to the Booking - Times page.
