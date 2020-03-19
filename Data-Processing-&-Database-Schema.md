@@ -1,13 +1,8 @@
 # Cloud SQL
 ## Overview
-Cloud SQL is used as the hosting service for the database. A relational database is used to store all the information related to the web services. The database stores information regarding the restaurants, users and reservations. The Express backend provides APIs to access and add to database tables.
+Git-Brunching is a client-side rendering web-app developed with NodeJS backend and React frontend. Hosting and all backend functionality such as storage and serverless functions are implemented using Cloud SQL, hosting a mySQL database to store all information related to the web-app. The database stores information regarding the restaurants, users and reservations. The Express backend provides APIs to access and add to database tables.
 
-## Set up
-### Step 1
-Add the database credentials to a '.env' file and add this to /backend. The database credentials can be found pinned on the #backend channel on the group slack page. 
-
-### Step 2
-Request you device's public IP to be added on the server. This can be done on the #backend slack group channel.
+![BEArchitecture](https://user-images.githubusercontent.com/48301204/77025467-109fc980-69f6-11ea-9d1b-f1990eb1668d.jpg)
 
 ## Database Schema
 ### Entities
