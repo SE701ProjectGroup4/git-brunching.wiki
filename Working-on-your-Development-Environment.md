@@ -157,7 +157,7 @@ Prettier is an optional extension for most common IDE's. This will help with for
 ## Contributing to the frontend
 
 
-# Setting up and running the *Testing Suite*
+# Setting up and running the *Frontend Testing Suite*
 ## Dependencies
 Use `$ npm i` in both the /frontend and /backend directories to set up the necessary dependencies.
 
@@ -183,6 +183,8 @@ Documentation for the commands you can use is found on the Cypress website.
 * Make sure to reference the webpage with `localhost:3000` and not your local ip as this will break it for other users
 * Separate tests where needed and give them appropriate names to make debugging with the test runner easier
 
+# Setting up and running the *Backend Testing Suite*
+etcetc
 
 # Links
 * Downloading Node - https://nodejs.org/en/
