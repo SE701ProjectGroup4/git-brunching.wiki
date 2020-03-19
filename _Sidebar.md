@@ -31,7 +31,3 @@
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
 * [Team](https://github.com/SE701Group3/git-brunching/wiki/Team)
-
-### Quick Links
-* [Slack](https://app.slack.com/client/TUD29LSNP/CUQGKU3B7)
-* Git Commands
