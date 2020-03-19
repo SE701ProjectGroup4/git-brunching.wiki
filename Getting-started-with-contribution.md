@@ -21,7 +21,7 @@ Labels identify where an issue is in its life cycle (ie; when it is pending revi
 To familiarize yourself with how issues are used in Git Branching, head over to [**this page**](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions) to find out more!
 
 ## Git Workflow
-If you pick up a development issue, you're going to need to learn about the fork-and-pull method that we employ
+If you pick up an _issue requiring development_, you're going to need to learn about the fork-and-pull method that we employ
 
 You can see an overview on how to fork and clone your own copy of the repository, what branch name conventions to use, and how to create a pull request [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 
