@@ -156,6 +156,23 @@ Prettier is an optional extension for most common IDE's. This will help with for
 
 ## Contributing to the frontend
 
+To add a new page to the front-end, you must first go into 'App.js' and import the newly created page.
+
+```
+import PageName from "./path/to/page.js";
+```
+
+Next, go under the 'switch' tag and follow this format to give that new page a path in the application:
+
+```           <Route
+            path="/[path]"
+            component={() => (
+              <[PageName]/>
+            )}
+          />
+```
+
+Once this is done, the page will now be accessible via the application
 
 # Setting up and running the *Frontend Testing Suite*
 ## Dependencies
