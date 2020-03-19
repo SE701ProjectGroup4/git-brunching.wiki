@@ -10,7 +10,7 @@
 * [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 * [Coding Conventions](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
-* [Dev Environment Setup & Guide](https://github.com/SE701Group3/git-brunching/wiki/Setting-up-and-working-on-your-development-environment)
+* [Dev Environment Setup & Guide](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
 
 ***
 
