@@ -7,28 +7,27 @@
 
 ### Contribution
 * [_**Getting Started**_](https://github.com/SE701Group3/git-brunching/wiki/getting-started-with-contribution)
-* [Github Issues and Label Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
-* [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 * [Coding Conventions](https://github.com/SE701Group3/git-brunching/wiki/Coding-Conventions)
+* [Github Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
+* [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 * [Dev Environment Setup & Guide](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
 
 ***
 
 ### Architecture
-#### Front End Architecture
-* [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
-* [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page---Guests-and-Date)
-* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page-Times)
-* [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Customer-Details-Page)
-* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 #### Back End Architecture
 * [High-Level Architecture](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture)
-#### Database Architecture
 * [Data Processing & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/Data-Processing-&-Database-Schema)
 #### Testing Architecture
 * [Test Plan](https://github.com/SE701Group3/git-brunching/wiki/Test-Plan)
 * [Test Case Temp](https://github.com/SE701Group3/git-brunching/wiki/TEST-CASE-TEMPLATE)
 * [Test Case Design](https://github.com/SE701Group3/git-brunching/wiki/Test-Case-Design)
+#### Front End Pages
+* [Landing Page](https://github.com/SE701Group3/git-brunching/wiki/Landing-Page)
+* [Booking Page - Guests and Date](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page---Guests-and-Date)
+* [Booking Page - Times](https://github.com/SE701Group3/git-brunching/wiki/Booking-Page-Times)
+* [Customer Details Page](https://github.com/SE701Group3/git-brunching/wiki/Customer-Details-Page)
+* [Confirmation Page](https://github.com/SE701Group3/git-brunching/wiki/Confirmation-Page)
 
 ***
 
