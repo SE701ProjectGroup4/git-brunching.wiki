@@ -25,7 +25,7 @@ If you pick up a development issue, you're going to need to learn about the fork
 
 You can see an overview on how to fork and clone your own copy of the repository, what branch name conventions to use, and how to create a pull request [**here.**](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 
-## Development environment setup
+## Working on your development environment
 Once you've successfully created your own working branch, you'll need to perform a few extra steps in order to get your development environment up and running.
 
 You can view the full steps, as well as some tips on how to properly contribute towards the project on [**this page.**](https://github.com/SE701Group3/git-brunching/wiki/Setting-up-and-working-on-your-development-environment) 
