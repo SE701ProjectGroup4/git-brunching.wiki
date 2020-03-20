@@ -12,7 +12,7 @@ To set up the website itself, React Router was used. You can learn more about it
  We used [Actions](https://redux.js.org/basics/actions/), [Reducers](https://redux.js.org/basics/reducers/), and [Epics](https://redux-observable.js.org/docs/basics/Epics.html) from Redux. . Epics were used for the majority of the API calls, so that it would be easier to manage our states.  
  If the developer's intent is to store items in a State, it's advised that you would make a subdirectory within this store directory, which will include both Actions and a Reducer. An Epic can also be included, but that would typically be if directly concerning API calls. Not necessarily an epic, that's more if you wanna do API calls. Usually, the API calls have three different types of actions. Default, Success, Fail. All Reducers need to get added to the React Router.
 
-Currently only one booking is ever stored in state. So any booking actions refer to the booking that is currently the focus. I.e. the booking that is being created or edited.
+Currently only one booking is ever stored in state at one time. So any booking actions refer to the booking that is currently the focus. I.e. the booking that is being created or edited.
 
 ## Ordering System
 When the idea for the product was first being developed, there was a great deal of discussion regarding implementing a menu and ordering system in addition to the booking system currently being put in place. Due to time constraints, the decision was made to discard this section of the idea, and focus solely on the reservation system themselves. Future developers on this project will find this to be the most substantial contribution they can make to the project.  
