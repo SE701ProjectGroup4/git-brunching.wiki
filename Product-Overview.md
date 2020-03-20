@@ -3,6 +3,7 @@
 ![landing_page_mock](https://user-images.githubusercontent.com/41189871/77064000-82523480-6a43-11ea-8f89-ea52766e2436.PNG)
 
 The landing page is the first page the user is greeted with when they access Git Brunching. The landing page contains functionality to allow users to select a restaurant and make a new booking, view an existing booking and allow restaurant managers to check all the bookings made to their restaurant. All the available restaurants are displayed in cards in a grid layout in the main section of the page. To create a new booking, the user can select a restaurant by clicking on it's card and will then be taken to the date/time selection page where they can begin the booking. The user can view an existing booking by clicking on the edit booking button which will open a popup, prompting the user to enter a booking code generated when the booking was originally created. Successfully entering the booking code will display a summary of the booking details and give the option to edit or delete the booking. The user also has the option to search for a specific restaurant using the search bar which filters the restaurant card by the text entered. (search functionality has not yet been implemented)
+
 Restaurant managers can view summaries of all the bookings made to their restaurant by clicking on the restaurant button. (The app only supports checking the bookings of one restaurant at this stage of development). 
 
 ## Booking
