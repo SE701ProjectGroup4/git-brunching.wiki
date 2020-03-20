@@ -212,7 +212,7 @@ Cypress is a desktop application that is installed on your computer.
 
 **Opening Cypress**
 * `./node_modules/.bin/cypress open`
-After launch cypress, you will be able to see the application as below:
+* After launch cypress, you will be able to see the application as below:
 ![image](https://user-images.githubusercontent.com/49338344/77130755-0cd77a00-6abe-11ea-8bd7-17852ebdd93a.png)
 
 # Links
