@@ -23,7 +23,7 @@
 * [Test Case Design](https://github.com/SE701Group3/git-brunching/wiki/Test-Case-Design)
 #### Front End Architecture
 * [Product Overview](https://github.com/SE701Group3/git-brunching/wiki/Product-Overview)
-* [How to Contribute](https://github.com/SE701Group3/git-brunching/wiki/How-to-Contribute)
+* [Future Work Suggestions](https://github.com/SE701Group3/git-brunching/wiki/Future-Work-Suggestions)
 
 
 ***
