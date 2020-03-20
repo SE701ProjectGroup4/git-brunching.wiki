@@ -23,6 +23,7 @@
 * [Test Case Design](https://github.com/SE701Group3/git-brunching/wiki/Test-Case-Design)
 #### Front End Architecture
 * [Product Overview](https://github.com/SE701Group3/git-brunching/wiki/Product-Overview)
+* [Routing and State Management](https://github.com/SE701Group3/git-brunching/wiki/Routing-and-State-Management)
 * [Future Work Suggestions](https://github.com/SE701Group3/git-brunching/wiki/Future-Work-Suggestions)
 
 
