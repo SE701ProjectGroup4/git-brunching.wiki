@@ -25,9 +25,9 @@ Hosting service and Deals.
 ## Current Bookings
 Restaurant button, signed as a restuarant, and you look at the bookings people have made to your restautant. This could be a place where people implement authentication, if you were so inclined. 
 
-##Coding Conventions
+## Coding Conventions
 
 We followed Airbnb, with some exceptions, as opposed to double quotes instead of single. We ensured we were following coding conventions through the use of ESLint. 
 
-##Login
+## Login
 For both customer and restaurant
