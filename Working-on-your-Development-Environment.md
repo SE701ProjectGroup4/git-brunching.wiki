@@ -21,7 +21,7 @@ During development, we chose to use CloudSQL as it is free and easy to set up. G
 3.  Set up a user that the Express backend can use to connect to the database (User tab -> Create user account. Set "Allow any host(%)".)
 4.  Add your computers IP address to the authorization whitelist (Authorization -> Add network)
 
-In the backend, create a .env file containing:
+In the ./backend directory, create a file named ".env" containing:
 
 ```
 DB_HOST=<Database IP found on Google SQL Overview>
