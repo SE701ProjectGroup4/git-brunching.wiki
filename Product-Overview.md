@@ -34,3 +34,37 @@ If the user wishes to view or change their booking they can do so by clicking th
 ![booking_summary](https://user-images.githubusercontent.com/41189871/77139904-a4e45c00-6adc-11ea-875d-0bfc42c8f53d.png)
 
 If the user enters their booking code they are provided with a summary of the information about their booking. From here they have two options. Firstly, they can delete their booking, this removes it from the database, so they won't be able to view it again. Secondly, they can edit their booking, this takes them through the same booking process outlined above. Starting at the Time and date selection and finishing with the confirmation. The only difference is the inputs are pre-filled with the old values and when the changes are confirmed the current booking is updated, ensuring the booking code remains the same.
+
+## Page Mapping
+
+This section includes a mapping of the pages shown above to there corresponding file/folder locations  
+
+**Landing Page** - Folder: frontend\src\landing  
+* LandingPage.js    - Provides the base level page layout
+* NoRestaurants.js  - Provides a placeholder if no restaurants are found on database query
+* RestaurantTile.js - Provides the restaurant cards/tile in the grid layout
+* SearchBar.js      - Provides the search bar at the top of the landing page  
+  
+  
+
+**Booking Page** - Folder: frontend\src\booking  
+* ContentContainer.js - Hold the progress bar and one of the three containers below based on the stage of the booking 
+   
+* **Time/Date Selection Page** - Folder: frontend\src\booking  
+    * TimeContainer.js    - Provides the page to select the time, date and number of seats  
+  
+* **User Details Page** - Folder: frontend\src\booking  
+    * DetailsContainer.js - Provides the page to enter user details  
+  
+* **Confirmation Page** - Folder: frontend\src\booking  
+    * ConfirmationContainer.js - Provides the page to show a booking summary for confirmation   
+  
+  
+
+**Booking Editing Modals** - Folder: frontend\src\landing\edit  
+* BookingEditPopupButton.js - Wraps the buttons to use for the edit booking modal
+* BookingEditPopupDialog.js - Holds the modal to edit and view your booking (as well as the modal to enter the code  
+
+The RestaurantViewBookingPage.js file is used to show the current reservations for restaurants, feature not yet complete.
+
+ 
