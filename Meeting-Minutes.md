@@ -76,6 +76,22 @@ Alex - Kungeng
 - Allocate two members to speak in the presentation on behalf of the front-end team
 - Proceed with integration from front-end to back-end, full functionality
 
+### **Meeting 4: 18/03/2020**
+**Present Members:** Brian Nguyen, George McErlean, Hassaan Mirza, Kungeng Wu, Alex Kim, Aditya Krishnan  
+**Condolences:** Chuyang Chen
+
+**Aim of Meeting:** Go over front-end and see future work that needs to be done
+
+### Main Points Discussed:
+- Brian goes over the features in place and what was needed to be done to proceed with integration
+- Hassaan volunteers to present at the demonstration
+- Documentation and styling to be done after the demonstration gone over
+
+### Aims for Next Meeting
+- Have all issues for front-end completed
+- Have all documentation for front-end ready for handover
+
+
 ## Back-End Team
 ### **Meeting 1: 10/03/2020**
 **Present Members:** Eric Leung, Grace Cocks, Ming Chen, Jacob Allen, Miles Erwin-Atmore  
@@ -174,3 +190,22 @@ Team 2: Grace, Jacob, Liam. Working on creating, updating and deleting bookings.
 - Fill automation test case for navigation - Done
 - Raise Issues
 - Test Case design
+
+## Presentation Team  
+### **Meeting 1: 18/03/2020**
+**Present Members:** Nidhinesh Nand, Brian Nguyen, Mohammad Hassaan Mirza, Ming Chen 
+**Condolences:** William Shin
+
+**Aim of Meeting:** Discuss slides, presentation flow, and go over the demonstration
+
+### Main Points Discussed:
+- Rehearsed slides developed by Eric Leung and Liam Caldwell
+- Decided flow of presentation would be:  
+ Nidhinesh introducing the project and discussing the main idea and who the audience is  
+ William discussing the test stack  
+ Hassaan going through the demo
+ Nidhinesh finishing off 
+
+### To do:
+- Do the presentation
+
