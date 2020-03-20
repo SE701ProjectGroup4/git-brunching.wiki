@@ -202,7 +202,18 @@ Documentation for the commands you can use is found on the Cypress website.
 * Separate tests where needed and give them appropriate names to make debugging with the test runner easier
 
 # Setting up and running the *Backend Testing Suite*
-etcetc
+
+# Setting up and running the *Frontend Testing Suite*
+Cypress is a desktop application that is installed on your computer. 
+
+**Installing Cypress via npm:**
+* `cd /your/project/path`
+* `npm install cypress --save-dev`
+
+**Opening Cypress**
+* `./node_modules/.bin/cypress open`
+After launch cypress, you will be able to see the application as below:
+![image](https://user-images.githubusercontent.com/49338344/77130755-0cd77a00-6abe-11ea-8bd7-17852ebdd93a.png)
 
 # Links
 * Downloading Node - https://nodejs.org/en/
