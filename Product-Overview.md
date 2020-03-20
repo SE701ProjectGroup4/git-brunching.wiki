@@ -1,21 +1,36 @@
 ## Landing Page
+
 ![landing_page_mock](https://user-images.githubusercontent.com/41189871/77064000-82523480-6a43-11ea-8f89-ea52766e2436.PNG)
 
-The Git Brunching landing page will take the user to an icon display of restaurants subscribed to the website's booking management service. allow the user to see the Menu by clicking on a dropdown icon. As of right now, the only restaurant that the user will be able to click on (and thus, book for) is Nandoz. There is a plan to have a search bar in the top part of the page, which exists to search for different restaurants. As of now, the only restaurant they get is Nandoz. Clicking onto the icon for Nandoz (likely to be an Item Card in Material-UI) will lead them to the booking page for the restaurant. In the top right corner of the page will be an Edit Booking button. Clicking on it will result in a pop-up, asking for your booking code. Submitting this will give another modal popup with a summary of your booking, with date, time, and seats. This will also have an Edit button at the bottom, clicking which will lead you to the Booking page.
-For returning to this Landing Page from any other page, press on the logo icon and you will be redirected back to it. 
+The Git Brunching landing page will take the user to a card display of restaurants which use the website's booking management service. From here the typical user has two options. Firstly, they can create a new booking, to do this the user can click one of the restaurant cards and it will take them to the time/date selection page to begin the booking process. Secondly, users can edit an existing booking which will open the modal shown below in the edit booking section. In addition to these actions, it is planned that restaurant managers will also be able to view all bookings for their restaurants. The existing functionality for this is under the restaurant button. In order to filter the restaurants the user is also presented with a search bar (currently not functional).
 
-## Booking Page
+## Booking
+### Time/Date Selection
 
-![](./images/booking_page.png)
 ![booking_page](https://user-images.githubusercontent.com/41189871/77064296-1a501e00-6a44-11ea-8d14-c20fd781bf6b.PNG)
 
-Once the client has selected Nandoz as the restaurant they wish to book t, they will be taken to this page, which is the first step of the booking process. The layout of this stage was done in a similar fashion to Dominos. The content of the page will be on a square-shaped layout, superimposed on a warm background. There will be a progress bar at the top of the page, underneath the header. This will also function in a similar manner to a navigation bar. The decided upon flow at the moment is Booking-Guests and Dates-> Booking:Times->Customer Details->Booking Confirmation.
-They will enter in their preferred date for the meal as well as the number of seats they require. Once they click Next, they will be taken to the Booking - Times page.
-This page comes second in the flow established in the progress bar. By now, the customer has selected the date they wish to make the booking for, and the number of guests that they will be wanting to have. On this page, they will be able to select the time they wish to make the booking for. The bookings will all be for 1 hour only. The times themselves will be horizontally displayed, presented as clickable button components in React. There will be a filter placed over the selections based off of the date the customer selected as well as the number of seats the customer wanted. Unavailable options will be greyed out. Selecting a time will change the color of the button. Once they click Next, they will be taken to the Customer Details page.
+Once the client has selected a restaurant they want to make a booking for they will be taken to this page. On initial load the page only displays the date and number of seats inputs. Once the user has selected both a date and a number of seats the times are displayed. The times which are unavailable for this date and number of people will be grayed out. Once the user has selected what time and date they want for their reservation they can continue to the next page which is where they input their details. Along the top of the page is a progress bar showing the user what stage of booking they are in, within this page Times is highlighted. Should the user want to return to the landing page they can click the logo at the top of the page to take them back.
 
-## Customer Details Page
-Third in the laid out progress flow. Once the customer has selected their booking date, the number of seats they need,and picked a time out of the available options, they arrive at the final part of the booking. Here, the customer enters in their personal details into a form. Their name, phone number, email address, and any additional notes are taken in. These additional notes include anything from how the table should be arranged to needing extra decorations for some of their guests. Once the customer clicks on the Done button in the lower right corner, all of this information will get stored into a database on the back-end side, and will lead to the Confirmation screen.
+In order to select a date a material UI datepicker is used. To supplement this the date-fns javascript library is used.
 
-## Confirmation Page
-This is the final screen that the customer will see as part of their booking, and as such, is the final item in the progress bar. Here, the customer will receive a "Your booking has been made successfully!" message, as well as a summary of the booking itself. They will also receive a booking number. This is the most important part of the screen, and is generated by the back-end after their booking has been stored in the database. This booking number will be the unique identifier of the customer's reservation. Once the customer has reviewed the content on the page, they can click on a Return Button down the bottom, which will take them back to the Landing page of Git Brunching. Here, they will now be able to go on the Edit Booking button and enter in their booking number to receive a summary of their reservation, with the option to edit it. Clicking on the Edit button will take them to the Booking - Guest and Date page.
+### User Details
 
+![details](https://user-images.githubusercontent.com/41189871/77139940-c2b1c100-6adc-11ea-8f98-dd77332b7d05.png)
+
+Upon heading to the user details page the progress bar along the top will update to show Details highlighted. Within this page the user has four input text fields. The first three, Name, phone number and email are required, while the last one, notes, is optional and can be used to make special requests. Once the user has entered their details they can continue to confirm their booking. Optionally, they can also go back and edit their selection for the date and time, if they changed their mind. Like the previous page if the user wants to return to the landing page they can click the logo at the top.
+
+### Confirmation Page
+
+![confirmation_page](https://user-images.githubusercontent.com/41189871/77139812-4d45f080-6adc-11ea-8a5b-300d6eea224d.png)
+
+Once the user has chosen when they want to eat and provided their details they are taken to a confirmation page. This page provides the user a summary of all the booking information they have provided allowing them to review it. If they are unhappy with what they have input they can go back to the other two pages and change their inputs. If they are happy they can click next and they will be taken to a page informing them of their completed booking and providing them with a code to track their booking. This can be done from the landing page and can be used to edit their booking.
+
+## Editing a Booking
+
+If the user wishes to view or change their booking they can do so by clicking the edit booking button from the landing page. This opens the modal seen below, entering a code will allow them to view their booking.
+
+![booking_id](https://user-images.githubusercontent.com/41189871/77138632-bbd47f80-6ad7-11ea-818d-91068ef7167d.png)
+
+![booking_summary](https://user-images.githubusercontent.com/41189871/77139904-a4e45c00-6adc-11ea-875d-0bfc42c8f53d.png)
+
+If the user enters their booking code they are provided with a summary of the information about their booking. From here they have two options. Firstly, they can delete their booking, this removes it from the database, so they won't be able to view it again. Secondly, they can edit their booking, this takes them through the same booking process outlined above. Starting at the Time and date selection and finishing with the confirmation. The only difference is the inputs are pre-filled with the old values and when the changes are confirmed the current booking is updated, ensuring the booking code remains the same.
