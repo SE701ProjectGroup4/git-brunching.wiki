@@ -1,4 +1,5 @@
-**Feel free to join and participate in your active slack channels**
+**Feel free to join and participate in your active slack channels**  
+  
 Each Team Member is listed below, along with their Github ID
 
 ### Project Lead
