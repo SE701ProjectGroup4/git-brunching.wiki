@@ -13,7 +13,7 @@ Each Team Member is listed below, along with their Github ID
 * Kungeng Wu - Kwu849
 * Hassaan Mirza - mmir415
 * George McErlean - George-E-M
-* Aditya Krishann
+* Aditya Krishann - Akrya
 * Alex Kim - kkim534
 
 ### Backend Team
