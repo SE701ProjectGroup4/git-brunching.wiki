@@ -1,6 +1,4 @@
-**Feel free to join and participate in your active slack channels**  
-  
-Each Team Member is listed below, along with their Github ID
+Each team member is listed below, along with their Github ID.
 
 ### Project Lead
 * Nidhinesh Nand - nidhineshnand
