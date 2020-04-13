@@ -11,6 +11,7 @@
 * [Github Conventions](https://github.com/SE701Group3/git-brunching/wiki/Github-Issues-and-Label-Conventions)
 * [Git Workflow](https://github.com/SE701Group3/git-brunching/wiki/Git-Workflow)
 * [Development Environment](https://github.com/SE701Group3/git-brunching/wiki/Working-on-your-Development-Environment)
+* [Self Assignment Practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices)
 
 ***
 
