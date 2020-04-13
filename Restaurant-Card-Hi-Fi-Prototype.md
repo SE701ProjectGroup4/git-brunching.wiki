@@ -14,6 +14,9 @@ This icon should have the following properties:
 * Right margin: 16px
 * Vertical alignment: centred
 
+This icon can be retrieved using the following import statement:
+`import MenuBookIcon from '@material-ui/icons/MenuBook'`
+
 ## Hovered State
 
 The hovered state of the button is shown in the image below:
