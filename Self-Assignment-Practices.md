@@ -12,3 +12,5 @@ When practicing self-assignment, it is important to consider how your contributi
 * Keep the rest of the team up to date with your progress by updating the status of your assigned work on the [team's project board](https://github.com/SE701ProjectGroup4/git-brunching/projects/1).
 
 Something else to keep in mind, there are only a limited number of issues for the team, so try to be mindful of not taking on more than your fair share of work. We want to ensure that everyone is able to complete a fair amount of work. 
+
+Happy coding everyone :blush:
