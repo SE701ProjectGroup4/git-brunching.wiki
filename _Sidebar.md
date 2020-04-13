@@ -27,6 +27,8 @@
 * [Routing and State Management](https://github.com/SE701Group3/git-brunching/wiki/Routing-and-State-Management)
 * [Future Work Suggestions](https://github.com/SE701Group3/git-brunching/wiki/Future-Work-Suggestions)
 
+### Hi-Fi Prototypes
+* [Restaurant Cards](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype)
 
 ***
 
