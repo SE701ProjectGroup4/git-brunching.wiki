@@ -10,7 +10,7 @@ Format:
 - Contribution, something else
 ***
 
-Contributions:
+Contributions (add your section based on the above template below here):
 
 ***
 **Jed Robertson**: **JedLJRobertson**
