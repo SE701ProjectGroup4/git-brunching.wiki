@@ -37,3 +37,4 @@
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
 * [Team](https://github.com/SE701Group3/git-brunching/wiki/Team)
+* [Contributions (Part 2/Group 4)](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Part-2-Contributions)
