@@ -64,7 +64,6 @@ Navigate to the `Import` tab in the PHPMyAdmin dashboard. Upload the SQL script 
 ### Using GCP
 GCP has an option to allow you to run the SQL script (from the link above).
 
-### Using
 # Setting up and working on the *Backend*
 
 ## Dependencies
