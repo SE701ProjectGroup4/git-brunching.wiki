@@ -5,7 +5,7 @@ Git-Brunching is a web-app developed with a NodeJS backend and React frontend. H
 
 ## Database Schema
 ### Entities
-* Restaurant: Contains details about the restaurant including its name
+* Restaurant: Contains details about the restaurant including its name and owner
 * Hours: Contains details about restaurant availability times including opening, closing times and the days the restaurant is open (which requires the `restaurantID`).
 * TableInfo: Contains details about table information for a restaurant including max guests allowed, status of table (which requires the `restaurantID`)
 * Reservation: Contains details about a reservation made by a user for a restaurant including user details, restaurant, and reservation time
