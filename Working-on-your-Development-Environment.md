@@ -11,7 +11,11 @@ There are four main components that you'll have to familiarize yourself with:
 We recommend following the order in the document as each module in the list depends on the previous one. Whenever you're testing the backend, you're going to need to make sure that your database is up and running. When you're testing your frontend, you're going to need both the database and backend running.
 
 # Setting up the *Database*
-## Setting up MySQL using XAMPP (Recommended)
+You will need a MySQL (like) database to connect the application to, and to have a correctly configured database with tables and data.
+
+## Setting up the database software
+
+### Option 1: Setting up MySQL using XAMPP (Recommended)
 For many, XAMPP is likely the easiest way to setup and manage the database. XAMPP is a easy to install package containing MariaDB (a FOSS version of MySQL), Apache (a web server) and PHYMyAdmin for configuring the database (a MySQL admin panel served via Apache). 
 
 1) Download XAMPP's installer from the [XAMPP Home Page](https://www.apachefriends.org/index.html)
@@ -24,7 +28,7 @@ From the PHPMyAdmin dashboard you can run the SQL script provided below (in Init
 
 By default, XAMPP will configure MySQL with a superuser `root` with no password (blank string), you can simply use 'localhost' as the `DB_HOST`, use these details to configure the application (below). 
 
-## Using Google CloudSQL (Skip if using XAMPP)
+### Option 2: Using Google CloudSQL
 This project uses MySql. MySql is a relational database management system, and can be downloaded [here.](https://dev.mysql.com/downloads/mysql/)
 
 During development, we chose to use CloudSQL as it is free and easy to set up. Google has extensive documentation [here](https://cloud.google.com/sql/docs/mysql) but a general overview of the process looks like:
@@ -35,6 +39,10 @@ During development, we chose to use CloudSQL as it is free and easy to set up. G
 4.  Add your computers IP address to the authorization whitelist (Authorization -> Add network)
 
 When configuring the application (below), use the IP address provided by Google for `DB_HOST` and the username and password configured in step 3. 
+
+### Option 3: Use an existing MySQL/MariaDB install
+
+If you already have a MySQL or MariaDB install, you can use that with the appropriate details below. 
 
 ## Configuring the Application to use your Database
 
