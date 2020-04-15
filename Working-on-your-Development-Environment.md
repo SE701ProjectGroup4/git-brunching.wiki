@@ -11,7 +11,20 @@ There are four main components that you'll have to familiarize yourself with:
 We recommend following the order in the document as each module in the list depends on the previous one. Whenever you're testing the backend, you're going to need to make sure that your database is up and running. When you're testing your frontend, you're going to need both the database and backend running.
 
 # Setting up the *Database*
-## Creation
+## Setting up MySQL using XAMPP (Recommended)
+For many, XAMPP is likely the easiest way to setup and manage the database. XAMPP is a easy to install package containing MariaDB (a FOSS version of MySQL), Apache (a web server) and PHYMyAdmin for configuring the database (a MySQL admin panel served via Apache). 
+
+1) Download XAMPP's installer from the [XAMPP Home Page](https://www.apachefriends.org/index.html)
+2) Run the installer and follow prompts, you can leave the settings as default
+3) Once the installation is complete, the XAMPP Control Panel should open, if not, open it from the start menu
+4) Start the Apache and MySQL modules in the control panel
+5) In your web-browser, navigate to `http://localhost/phpmyadmin` to view the PHPMyAdmin dashboard
+
+From the PHPMyAdmin dashboard you can run the SQL script provided below (in Initializing the database with data) to create the appropriate database, tables and sample data.
+
+By default, XAMPP will configure MySQL with a superuser `root` with no password (blank string), you can simply use 'localhost' as the `DB_HOST`, use these details to configure the application (below). 
+
+## Using Google CloudSQL (Skip if using XAMPP)
 This project uses MySql. MySql is a relational database management system, and can be downloaded [here.](https://dev.mysql.com/downloads/mysql/)
 
 During development, we chose to use CloudSQL as it is free and easy to set up. Google has extensive documentation [here](https://cloud.google.com/sql/docs/mysql) but a general overview of the process looks like:
@@ -21,10 +34,14 @@ During development, we chose to use CloudSQL as it is free and easy to set up. G
 3.  Set up a user that the Express backend can use to connect to the database (User tab -> Create user account. Set "Allow any host(%)".)
 4.  Add your computers IP address to the authorization whitelist (Authorization -> Add network)
 
+When configuring the application (below), use the IP address provided by Google for `DB_HOST` and the username and password configured in step 3. 
+
+## Configuring the Application to use your Database
+
 In the ./backend directory, create a file named ".env" containing:
 
 ```
-DB_HOST=<Database IP found on Google SQL Overview>
+DB_HOST=<Database address>
 DB_DATABASE=<database name>
 DB_USER=<username>
 DB_PASS=<password>
