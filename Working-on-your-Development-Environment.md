@@ -56,7 +56,7 @@ DB_PASS=<password>
 ```
 
 ## Initializing the database with data
-We've exported one of our testing databases into an sql script that sets up any tables, as well as creates some dummy data to use for testing the application. This can be [found here](https://gist.github.com/MingChen91/1abe6f71bf7ca4ebed27db0429875a46?fbclid=IwAR09e0aQSL-_ui1hE7Nqfvn7d95zuFbx9tJuhvFRZooIIGsqkXUDRCHYYMI)
+We've exported one of our testing databases into an sql script that sets up any tables, as well as creates some dummy data to use for testing the application. This can be [found here](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/backend/restaurant_db.sql)
 
 ### In XAMPP
 Navigate to the `Import` tab in the PHPMyAdmin dashboard. Upload the SQL script (from the link above) and execute it, following the instructions.
