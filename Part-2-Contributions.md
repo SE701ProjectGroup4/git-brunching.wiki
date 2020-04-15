@@ -26,7 +26,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Jed Robertson**: **JedLJRobertson**
 - Added this wiki page
-- Wrote documentation for database setup in a variety of environments (#194)[https://github.com/SE701ProjectGroup4/git-brunching/issues/194]
+- Wrote documentation for database setup in a variety of environments [194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194)
 ***
 
 **Jun Han Zhu**: tomatopaste202
