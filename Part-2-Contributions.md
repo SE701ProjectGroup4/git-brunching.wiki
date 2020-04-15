@@ -7,7 +7,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ## Format
 
 ***
-**Some Contributor**: **GithubName**
+**Some Contributor**: GithubName
 - Contribution
 - Contribution, something else
 ***
@@ -24,7 +24,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Greyed out Reservations button when not logged in
 ***
 
-**Jed Robertson**: **JedLJRobertson**
+**Jed Robertson**: JedLJRobertson
 - Added this wiki page
 - Wrote documentation for database setup in a variety of environments [194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194)
 ***
