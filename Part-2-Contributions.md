@@ -4,7 +4,7 @@ Please keep in **alphabetical order**!
 
 Warning!: _Github Wiki deals poorly with concurrent access, please don't keep this page open for ages. check back after making your contribution (say a few hours later) to make sure it wasn't overwritten._
 
-Format: 
+## Format: 
 
 ***
 **Some Contributor**: **GithubName**
@@ -12,29 +12,26 @@ Format:
 - Contribution, something else
 ***
 
-Contributions (add your section based on the above template below here):
+## Contributions 
+(add your section based on the above template below here):
 
 ***
 **Bryan Ang**: ZianYangAng
 - Cancel booking button
 ***
 
-***
 **Hong Shi**: HongShi10
 - Greyed out Reservations button when not logged in
 ***
 
-***
 **Jed Robertson**: **JedLJRobertson**
 - Added this wiki page
 ***
 
-***
 **Jun Han Zhu**: tomatopaste202
 - fixed number of guests input
 ***
 
-***
 **Madeleine Beagley**: maddiebeagley
 - Generated documentation for [self-assignment best practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices) 
 - Generated a [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype) for menu button component on restaurant cards (Issue #179)
@@ -42,7 +39,6 @@ Contributions (add your section based on the above template below here):
 - Subteam leader
 ***
 
-***
 **Wendy Yao**: wryao64
 - updated Restaurant data model in database, dump script & API
 ***
