@@ -11,4 +11,4 @@ Git-Brunching is a web-app developed with a NodeJS backend and React frontend. H
 * Reservation: Contains details about a reservation made by a user for a restaurant including user details, restaurant, and reservation time
 * User: Contains details about the user who made the reservation. This cannot exist without a single reservation. 
 
-![Restaurant DB Schema](https://user-images.githubusercontent.com/48301693/76732905-9805f680-67c4-11ea-9982-924fff10967b.png)
+![Restaurant DB Schema](https://user-images.githubusercontent.com/27871855/79302109-77ee6200-7f3f-11ea-87eb-26d321030e71.png)
