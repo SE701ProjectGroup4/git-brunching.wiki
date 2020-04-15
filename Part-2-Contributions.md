@@ -35,6 +35,14 @@ Contributions (add your section based on the above template below here):
 ***
 
 ***
+**Madeleine Beagley**: maddiebeagley
+- Generated documentation for [self-assignment best practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices) 
+- Generated a [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype) for menu button component on restaurant cards (Issue #179)
+- Added menu button on restaurant cards as per hi-fi prototype specification (Issue #180)
+- Subteam leader
+***
+
+***
 **Wendy Yao**: wryao64
 - updated Restaurant data model in database, dump script & API
 ***
