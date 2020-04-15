@@ -4,7 +4,7 @@ Please keep in **alphabetical order**!
 
 Warning!: _Github Wiki deals poorly with concurrent access, please don't keep this page open for ages. check back after making your contribution (say a few hours later) to make sure it wasn't overwritten._
 
-## Format: 
+## Format
 
 ***
 **Some Contributor**: **GithubName**
