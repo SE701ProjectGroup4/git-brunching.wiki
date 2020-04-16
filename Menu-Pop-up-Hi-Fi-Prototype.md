@@ -3,7 +3,7 @@ For single page and multi-page menus:
 ![Menu pop up diagram](https://user-images.githubusercontent.com/40927123/79405836-8a24da80-7fe9-11ea-9e36-30b44363103b.png)
 
 ## Styling
-Some of these can be achieved with the classes defined here: [LandingPage.module.css](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/frontend/src/landing/LandingPage.module.css)
+Most of these use pre-existing themes/classes like in this file: [LandingPage.module.css](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/frontend/src/landing/LandingPage.module.css)
 - Main Panel
   - background: white
   - box shadow: -1px 7px 35px -14px rgba(0,0,0,0.75)
