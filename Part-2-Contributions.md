@@ -32,6 +32,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Jun Han Zhu**: tomatopaste202
 - fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
+- manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
 ***
 
 **Madeleine Beagley**: maddiebeagley
