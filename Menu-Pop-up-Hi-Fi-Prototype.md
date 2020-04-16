@@ -1,4 +1,3 @@
-# WIP
 For single page and multi-page menus:
 ![Menu pop up diagram](https://user-images.githubusercontent.com/40927123/79405836-8a24da80-7fe9-11ea-9e36-30b44363103b.png)
 
