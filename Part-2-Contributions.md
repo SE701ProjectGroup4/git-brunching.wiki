@@ -17,20 +17,21 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 ***
 **Bryan Ang**: ZianYangAng
-- Cancel booking button
+- Cancel booking button ([Issue #190](https://github.com/SE701ProjectGroup4/git-brunching/issues/190))
 ***
 
 **Hong Shi**: HongShi10
-- Greyed out Reservations button when not logged in
+- Sub-team leader
+- Greyed out Reservations button when not logged in ([Issue #207](https://github.com/SE701ProjectGroup4/git-brunching/issues/207))
 ***
 
 **Jed Robertson**: JedLJRobertson
 - Added this wiki page
-- Wrote documentation for database setup in a variety of environments [194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194)
+- Wrote documentation for database setup in a variety of environments ([Issue #194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194))
 ***
 
 **Jun Han Zhu**: tomatopaste202
-- fixed number of guests input
+- fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
 ***
 
 **Madeleine Beagley**: maddiebeagley
@@ -41,5 +42,6 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 
 **Wendy Yao**: wryao64
-- updated Restaurant data model in database, dump script & API
+- updated Restaurant data model in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
+- created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
 ***
