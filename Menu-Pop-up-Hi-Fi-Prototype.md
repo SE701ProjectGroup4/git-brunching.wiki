@@ -6,7 +6,7 @@ For single page and multi-page menus:
 - Clicking Cancel closes pop up
 - Clicking outside of the main panel also closes pop up
 - Clicking Make Booking take use to time selection and # of guests screen
-- If restaurant has multi-page menus then buttons with the left and right chevrons allow users to cycle through them
+- For multi-page menus the buttons with the left and right chevrons allow users to cycle through them
   - The currently displayed page is also highlighted by one of the pagination dots at the bottom.
 
 ## Styling
