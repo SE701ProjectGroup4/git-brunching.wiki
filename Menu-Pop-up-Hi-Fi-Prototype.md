@@ -3,10 +3,10 @@ For single page and multi-page menus:
 ![Menu pop up diagram](https://user-images.githubusercontent.com/40927123/79405836-8a24da80-7fe9-11ea-9e36-30b44363103b.png)
 
 ## Functionality
-- Clicking Cancel closes pop up
-- Clicking outside of the main panel also closes pop up
-- Clicking Make Booking take use to time selection and # of guests screen
-- For multi-page menus the buttons with the left and right chevrons allow users to cycle through them
+- Clicking Cancel closes pop up.
+- Clicking outside of the main panel also closes pop up.
+- Clicking Make Booking take use to time selection and # of guests screen.
+- For multi-page menus,buttons with the left & right chevrons allow users to cycle through them.
   - The currently displayed page is also highlighted by one of the pagination dots at the bottom.
 
 ## Styling
