@@ -3,15 +3,35 @@ For single page and multi-page menus:
 ![Menu pop up diagram](https://user-images.githubusercontent.com/40927123/79405836-8a24da80-7fe9-11ea-9e36-30b44363103b.png)
 
 ## Styling
-Majority of these can be achieved with the classes defined here: [LandingPage.module.css](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/frontend/src/landing/LandingPage.module.css)
+Some of these can be achieved with the classes defined here: [LandingPage.module.css](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/frontend/src/landing/LandingPage.module.css)
 - Main Panel
   - background: white
   - box shadow: -1px 7px 35px -14px rgba(0,0,0,0.75)
+  - size: as shown above is 655x864px but will probably change
+- Name
+  - font: Roboto bold 24px
+  - color: black
+- Horizontal line
+  - color: #C8C8C8
+  - thickness: 1px
+- Menu Image
+  - size: as shown above is 581x731 but will probably change
+
+
+- Arrows
+  - text: ' **‹** ' ' **›** '
+  - font: Roboto bold 72px
+  - color: white 50% opacity
+- Pagination Dots
+  - size: 10px
+  - fill: white 50% opacity
+
+
 - Buttons
   - border-radius: 4px
   - height: 36.5px
   - width: 138px (or more if required)
-  - font: 
+  - font: Roboto 14px CAPS
 - Cancel Button 
   - fill: white (on hover #45C766)
   - border: 1px #45C766
