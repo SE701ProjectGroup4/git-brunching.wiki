@@ -27,11 +27,13 @@ Most of these use pre-existing themes/classes like in this file: [LandingPage.mo
   - fill: white 50% opacity
 
 
-- Buttons
+- Buttons - Existing implementation here: [BookingEditPopupButton.js](https://github.com/SE701ProjectGroup4/git-brunching/tree/master/frontend/src/landing/edit)
   - border-radius: 4px
   - height: 36.5px
   - width: 138px (or more if required)
   - font: Roboto 14px CAPS
+  - text-alignment: vertically and horizontally centered
+  - spacing: 20px
 - Cancel Button 
   - fill: white (on hover #45C766)
   - border: 1px #45C766
