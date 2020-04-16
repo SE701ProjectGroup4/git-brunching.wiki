@@ -6,8 +6,9 @@ For single page and multi-page menus:
 - Clicking Cancel closes pop up.
 - Clicking outside of the main panel also closes pop up.
 - Clicking Make Booking take use to time selection and # of guests screen.
-- For multi-page menus, buttons with the left & right chevrons allow users to cycle through them.
-  - The currently displayed page is also highlighted by one of the pagination dots at the bottom.
+- For multi-page menus:
+  - Buttons with left & right chevrons allow users to cycle through them.
+  - The current page is also highlighted by one of the pagination dots at the bottom.
 
 ## Styling
 Most of these use pre-existing themes/classes like in this file: [LandingPage.module.css](https://github.com/SE701ProjectGroup4/git-brunching/blob/master/frontend/src/landing/LandingPage.module.css)
