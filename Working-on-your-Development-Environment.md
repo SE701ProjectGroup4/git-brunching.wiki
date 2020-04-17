@@ -28,6 +28,8 @@ From the PHPMyAdmin dashboard you can run the SQL script provided below (in Init
 
 By default, XAMPP will configure MySQL with a superuser `root` with no password (blank string), you can simply use 'localhost' as the `DB_HOST`, use these details to configure the application (below). 
 
+**Note: For Mac OS X users, if XAMPP and phpmyadmin prove to be problematic go to [Option 3](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Working-on-your-Development-Environment#option-3-use-an-existing-mysqlmariadb-install).**
+
 ### Option 2: Using Google CloudSQL
 This project uses MySql. MySql is a relational database management system, and can be downloaded [here.](https://dev.mysql.com/downloads/mysql/)
 
@@ -40,9 +42,14 @@ During development, we chose to use CloudSQL as it is free and easy to set up. G
 
 When configuring the application (below), use the IP address provided by Google for `DB_HOST` and the username and password configured in step 3. 
 
-### Option 3: Use an existing MySQL/MariaDB install
+### Option 3: Use an existing MySQL/MariaDB install (Recommended for Mac OS X)
 
 If you already have a MySQL or MariaDB install, you can use that with the appropriate details below. 
+
+Otherwise, do the following:
+1. Install MySQL or MariaDB and initialise a database. 
+2. Install MySQL Workbench (or a similar tool) to manage the database using a friendly user interface.
+3. Connect to the MySQL/MariaDB server using MySQL Workbench.
 
 ## Configuring the Application to use your Database
 
