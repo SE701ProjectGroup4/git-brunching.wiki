@@ -22,6 +22,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Gargi Bansal**: gargi-bansal
 - Added documentation for Mac OS X database setup ([Issue #195](https://github.com/SE701ProjectGroup4/git-brunching/issues/195))
+- Added ability to delete reservations from "Edit Booking" on the homepage ([Issue #234](https://github.com/SE701ProjectGroup4/git-brunching/issues/234))
 ***
 
 **Hong Shi**: HongShi10
