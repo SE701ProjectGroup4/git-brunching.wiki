@@ -20,6 +20,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Cancel booking button ([Issue #190](https://github.com/SE701ProjectGroup4/git-brunching/issues/190))
 ***
 
+**Gargi Bansal**: gargi-bansal
+- Added documentation for Mac OS X database setup ([Issue #195](https://github.com/SE701ProjectGroup4/git-brunching/issues/195))
+***
+
 **Hong Shi**: HongShi10
 - Sub-team leader
 - Greyed out Reservations button when not logged in ([Issue #207](https://github.com/SE701ProjectGroup4/git-brunching/issues/207))
