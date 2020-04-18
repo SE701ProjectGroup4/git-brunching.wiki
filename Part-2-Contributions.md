@@ -18,6 +18,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 **Bryan Ang**: ZianYangAng
 - Cancel booking button ([Issue #190](https://github.com/SE701ProjectGroup4/git-brunching/issues/190))
+- Connected Reservations frontend and backend together ([Issue #205](https://github.com/SE701ProjectGroup4/git-brunching/issues/205))
 ***
 
 **Gargi Bansal**: gargi-bansal
