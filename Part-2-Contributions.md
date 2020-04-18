@@ -36,8 +36,8 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 
 **Jun Han Zhu**: tomatopaste202
-- fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
-- manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
+- Fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
+- Manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
 ***
 
 **Madeleine Beagley**: maddiebeagley
@@ -49,6 +49,8 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 
 **Wendy Yao**: wryao64
-- updated Restaurant data model in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
-- created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
+- Updated Restaurant table in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
+- Created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
+- Modified Reservation table in the database, updated dump script, modified Reservation API to match database (and fixed broken endpoints) (Issues [#239](https://github.com/SE701ProjectGroup4/git-brunching/issues/239), [#242](https://github.com/SE701ProjectGroup4/git-brunching/issues/242), [#236](https://github.com/SE701ProjectGroup4/git-brunching/issues/236))
+- Created Menu table in database, updated dump script ([#183](https://github.com/SE701ProjectGroup4/git-brunching/issues/183))
 ***
