@@ -28,6 +28,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 **Hong Shi**: HongShi10
 - Sub-team leader
 - Greyed out Reservations button when not logged in ([Issue #207](https://github.com/SE701ProjectGroup4/git-brunching/issues/207))
+- Created API endpoints for Reviews and routing ([Issue #209](https://github.com/SE701ProjectGroup4/git-brunching/issues/209))
 ***
 
 **Jed Robertson**: JedLJRobertson
