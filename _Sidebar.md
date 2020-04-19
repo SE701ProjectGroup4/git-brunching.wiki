@@ -30,8 +30,10 @@
 *** 
 
 ### Hi-Fi Prototypes
+* [Homepage](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Homepage-Hi-Fi-Prototype)
 * [Restaurant Cards](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype)
 * [Menu Pop up](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Menu-Pop-up-Hi-Fi-Prototype)
+
 ***
 
 ### Assignment Related Content
