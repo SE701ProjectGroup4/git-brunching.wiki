@@ -55,4 +55,5 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
 - Modified Reservation table in the database, updated dump script, modified Reservation API to match database (and fixed broken endpoints) (Issues [#239](https://github.com/SE701ProjectGroup4/git-brunching/issues/239), [#242](https://github.com/SE701ProjectGroup4/git-brunching/issues/242), [#236](https://github.com/SE701ProjectGroup4/git-brunching/issues/236))
 - Created Menu table in database, updated dump script ([#183](https://github.com/SE701ProjectGroup4/git-brunching/issues/183))
+- Fixed Reservation API that was conflicting, updated front-end calls to API to pass correct parameters ([Issue #250](https://github.com/SE701ProjectGroup4/git-brunching/issues/250))
 ***
