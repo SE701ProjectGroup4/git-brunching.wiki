@@ -9,7 +9,7 @@
    cd <repo-name>
 
    # 3. Assign the original repo to remote (name it "upstream")
-   git remote add upstream https://github.com/SE701Group3/git-brunching
+   git remote add upstream https://github.com/SE701ProjectGroup4/git-brunching
 
    # 4. Check that you've correctly assigned 'upstream'
    git remote -v  
