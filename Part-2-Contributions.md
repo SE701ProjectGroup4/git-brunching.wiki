@@ -36,6 +36,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Sub team leader
 - Added this wiki page
 - Wrote documentation for database setup in a variety of environments ([Issue #194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194))
+- Converted backend to be database-name agnostic for better operations ([Issue #196](https://github.com/SE701ProjectGroup4/git-brunching/issues/196))
 ***
 
 **Jun Han Zhu**: tomatopaste202
