@@ -53,6 +53,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Subteam leader
 ***
 
+**Mitchell Faulconbridge**: mitchfaulcon
+- Fixed dates being saved in the database in one timezone then being read out in a different one ([Issue #148](https://github.com/SE701ProjectGroup4/git-brunching/issues/148))
+***
+
 **Wendy Yao**: wryao64
 - Updated Restaurant table in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
 - Created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
