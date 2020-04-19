@@ -61,3 +61,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed Reservation API that was conflicting, updated front-end calls to API to pass correct parameters ([Issue #250](https://github.com/SE701ProjectGroup4/git-brunching/issues/250))
 - Updated Database documentation ([High Level Architecture & Database Schema](https://github.com/SE701ProjectGroup4/git-brunching/wiki/High-Level-Architecture-&-Database-Schema))
 ***
+
+**Richard Ng**: richardng12
+- Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
+***
