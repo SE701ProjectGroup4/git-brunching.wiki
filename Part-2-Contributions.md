@@ -45,6 +45,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
 ***
 
+**Ken Fong**: DragonMeme
+- Fixed and re-modelled restaurant API (Issues [#177](https://github.com/SE701ProjectGroup4/git-brunching/issues/177), [#208](https://github.com/SE701ProjectGroup4/git-brunching/issues/208))
+***
+
 **Madeleine Beagley**: maddiebeagley
 - Generated documentation for [self-assignment best practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices) 
 - Generated a [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype) for menu button component on restaurant cards ([Issue #179](https://github.com/SE701ProjectGroup4/git-brunching/issues/179))
