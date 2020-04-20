@@ -74,3 +74,8 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 **Richard Ng**: richardng12
 - Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
 ***
+
+**Jainal Gandhi**: JainalGadhi
+- Added custom image/logo support for restaurants in backend and frontend ([Issue #269](https://github.com/SE701ProjectGroup4/git-brunching/issues/269), [Issue #169](https://github.com/SE701ProjectGroup4/git-brunching/issues/169))
+- Created endpoint to get most popular restaurants and endpoint to get restaurant's which are currently open ([Issue #253](https://github.com/SE701ProjectGroup4/git-brunching/issues/253))
+***
