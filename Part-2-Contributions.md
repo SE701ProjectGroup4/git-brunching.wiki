@@ -25,6 +25,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added documentation for Mac OS X database setup ([Issue #195](https://github.com/SE701ProjectGroup4/git-brunching/issues/195))
 - Added ability to delete reservations from "Edit Booking" on the homepage ([Issue #234](https://github.com/SE701ProjectGroup4/git-brunching/issues/234))
 - Created [hi-fi prototypes](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Homepage-Hi-Fi-Prototype) for adding category rows to the homepage ([Issue #258](https://github.com/SE701ProjectGroup4/git-brunching/issues/258))
+- Added the ability to search for restaurants on the homepage on the front end ([Issue #198](https://github.com/SE701ProjectGroup4/git-brunching/issues/198))
 ***
 
 **Hong Shi**: HongShi10
