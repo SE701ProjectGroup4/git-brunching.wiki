@@ -26,6 +26,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added ability to delete reservations from "Edit Booking" on the homepage ([Issue #234](https://github.com/SE701ProjectGroup4/git-brunching/issues/234))
 - Created [hi-fi prototypes](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Homepage-Hi-Fi-Prototype) for adding category rows to the homepage ([Issue #258](https://github.com/SE701ProjectGroup4/git-brunching/issues/258))
 - Added the ability to search for restaurants on the homepage on the front end ([Issue #198](https://github.com/SE701ProjectGroup4/git-brunching/issues/198))
+- Fixed delete and modify reservation functionality on the reservations page ([Issue #213](https://github.com/SE701ProjectGroup4/git-brunching/issues/213))
 ***
 
 **Hong Shi**: HongShi10
