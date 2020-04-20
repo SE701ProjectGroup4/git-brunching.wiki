@@ -51,6 +51,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed and re-modelled restaurant API (Issues [#177](https://github.com/SE701ProjectGroup4/git-brunching/issues/177), [#208](https://github.com/SE701ProjectGroup4/git-brunching/issues/208))
 ***
 
+**Lucas Hsieh**: jhsi517
+- Implemented the API for searching restaurants Issues [#264](https://github.com/SE701ProjectGroup4/git-brunching/issues/264)
+***
+
 **Madeleine Beagley**: maddiebeagley
 - Generated documentation for [self-assignment best practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices) 
 - Generated a [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype) for menu button component on restaurant cards ([Issue #179](https://github.com/SE701ProjectGroup4/git-brunching/issues/179))
