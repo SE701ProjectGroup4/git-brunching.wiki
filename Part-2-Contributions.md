@@ -57,6 +57,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Lucas Hsieh**: jhsi517
 - Implemented the API for searching restaurants Issues [#264](https://github.com/SE701ProjectGroup4/git-brunching/issues/264)
+- Implemented the SMTP server and integrated with the reservation API (Issues #275)
 ***
 
 **Madeleine Beagley**: maddiebeagley
