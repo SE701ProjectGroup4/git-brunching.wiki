@@ -21,6 +21,11 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Connected Reservations frontend and backend together ([Issue #205](https://github.com/SE701ProjectGroup4/git-brunching/issues/205))
 ***
 
+**Dhruv Phadnis**: mini
+- Made hi-fi prototype for menus
+- Minor bug fixes
+***
+
 **Gargi Bansal**: gargi-bansal
 - Added documentation for Mac OS X database setup ([Issue #195](https://github.com/SE701ProjectGroup4/git-brunching/issues/195))
 - Added ability to delete reservations from "Edit Booking" on the homepage ([Issue #234](https://github.com/SE701ProjectGroup4/git-brunching/issues/234))
@@ -37,6 +42,12 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Created API endpoints for Reviews and routing ([Issue #209](https://github.com/SE701ProjectGroup4/git-brunching/issues/209))
 - Created API endpoints for Menus and routing ([Issue #184](https://github.com/SE701ProjectGroup4/git-brunching/issues/184))
 - Created Swagger documentation for APIs
+***
+
+**Jainal Gandhi**: JainalGadhi
+- Added custom image/logo support for restaurants in backend and frontend ([Issue #269](https://github.com/SE701ProjectGroup4/git-brunching/issues/269), [Issue #169](https://github.com/SE701ProjectGroup4/git-brunching/issues/169))
+- Created endpoint to get most popular restaurants and endpoint to get restaurants which are currently open ([Issue #253](https://github.com/SE701ProjectGroup4/git-brunching/issues/253))
+- Created endpoint to get new restaurants ([Issue #276](https://github.com/SE701ProjectGroup4/git-brunching/issues/276))
 ***
 
 **Jed Robertson**: JedLJRobertson
@@ -73,6 +84,11 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Made available booking times update as the number of guests changes ([Issue #272](https://github.com/SE701ProjectGroup4/git-brunching/issues/272))
 ***
 
+**Richard Ng**: richardng12
+- Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
+- Debugging test environment
+***
+
 **Wendy Yao**: wryao64
 - Updated Restaurant table in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
 - Created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
@@ -84,22 +100,6 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Wulei Gui**: wgui783
 - Added test cases for backend api capacity ([Issue #240](https://github.com/SE701ProjectGroup4/git-brunching/issues/240))
-***
-
-**Richard Ng**: richardng12
-- Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
-- Debugging test environment
-***
-
-**Jainal Gandhi**: JainalGadhi
-- Added custom image/logo support for restaurants in backend and frontend ([Issue #269](https://github.com/SE701ProjectGroup4/git-brunching/issues/269), [Issue #169](https://github.com/SE701ProjectGroup4/git-brunching/issues/169))
-- Created endpoint to get most popular restaurants and endpoint to get restaurants which are currently open ([Issue #253](https://github.com/SE701ProjectGroup4/git-brunching/issues/253))
-- Created endpoint to get new restaurants ([Issue #276](https://github.com/SE701ProjectGroup4/git-brunching/issues/276))
-***
-
-**Dhruv Phadnis**: mini
-- Made hi-fi prototype for menus
-- Minor bug fixes
 ***
 
 **Yifei Chen**: yfchen12
