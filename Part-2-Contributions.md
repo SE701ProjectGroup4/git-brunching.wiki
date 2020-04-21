@@ -78,7 +78,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 
 **Wulei Gui**: wgui783
-- Added test cases for backend api capacity ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/240))
+- Added test cases for backend api capacity ([Issue #240](https://github.com/SE701ProjectGroup4/git-brunching/issues/240))
 ***
 
 **Richard Ng**: richardng12
