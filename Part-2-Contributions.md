@@ -87,6 +87,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Richard Ng**: richardng12
 - Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
+- Debugging test environment
 ***
 
 **Jainal Gandhi**: JainalGadhi
