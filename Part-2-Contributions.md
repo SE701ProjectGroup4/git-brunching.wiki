@@ -77,6 +77,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Updated Database documentation ([High Level Architecture & Database Schema](https://github.com/SE701ProjectGroup4/git-brunching/wiki/High-Level-Architecture-&-Database-Schema))
 ***
 
+**Wulei Gui**: wgui783
+- Added test cases for backend api capacity ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/240))
+***
+
 **Richard Ng**: richardng12
 - Added input validation when booking a table ([Issue #237](https://github.com/SE701ProjectGroup4/git-brunching/issues/237))
 ***
