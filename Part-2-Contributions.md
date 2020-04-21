@@ -44,7 +44,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Created Swagger documentation for APIs
 ***
 
-**Jainal Gandhi**: JainalGadhi
+**Jainal Gandhi**: JainalGandhi
 - Added custom image/logo support for restaurants in backend and frontend ([Issue #269](https://github.com/SE701ProjectGroup4/git-brunching/issues/269), [Issue #169](https://github.com/SE701ProjectGroup4/git-brunching/issues/169))
 - Created endpoint to get most popular restaurants and endpoint to get restaurants which are currently open ([Issue #253](https://github.com/SE701ProjectGroup4/git-brunching/issues/253))
 - Created endpoint to get new restaurants ([Issue #276](https://github.com/SE701ProjectGroup4/git-brunching/issues/276))
