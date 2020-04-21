@@ -28,6 +28,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added the ability to search for restaurants on the homepage on the front end ([Issue #198](https://github.com/SE701ProjectGroup4/git-brunching/issues/198))
 - Fixed delete and modify reservation functionality on the reservations page ([Issue #213](https://github.com/SE701ProjectGroup4/git-brunching/issues/213))
 - Added new categories to homepage and linked them to the correct APIs ([Issue #200](https://github.com/SE701ProjectGroup4/git-brunching/issues/200))
+- Made search on home page dynamic ([Issue #277](https://github.com/SE701ProjectGroup4/git-brunching/issues/277))
 ***
 
 **Hong Shi**: HongShi10
