@@ -104,6 +104,6 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Yifei Chen**: yfchen12
 - Created API endpoint to get the minimum MinGuests and maximum MaxGuests of tables in a restaurant ([Issue #223](https://github.com/SE701ProjectGroup4/git-brunching/issues/223))
-- Fixed the lage guest number bug in the booking page and made enhancement on it ([Issue #175](https://github.com/SE701ProjectGroup4/git-brunching/issues/175), [Issue #193](https://github.com/SE701ProjectGroup4/git-brunching/issues/193))
+- Fixed the large guest number bug in the booking page and made enhancement on it ([Issue #175](https://github.com/SE701ProjectGroup4/git-brunching/issues/175), [Issue #193](https://github.com/SE701ProjectGroup4/git-brunching/issues/193))
 - Fixed tableCapacity undefinded bug ([Issue #283](https://github.com/SE701ProjectGroup4/git-brunching/issues/283))
 ***
