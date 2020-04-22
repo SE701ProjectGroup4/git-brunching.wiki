@@ -240,6 +240,19 @@ Documentation for the commands you can use is found on the Cypress website.
 
 # Setting up and running the *Backend Testing Suite*
 
+1. Install Docker Desktop (For Windows 10 Professional, Mac) or Docker Toolbox (For Windows 10 Home)
+2. npm install in `./backend`
+3. change `mock` in `./backend/config/index.js` to true
+4. in `./backend` run `npm run mockTest`
+5. If you want to add more tests to be run, add the relevant paths to `./backend/tests/tests.js`
+
+### Potential errors
+* With Docker Toolbox, there may be some potential path errors in test.sh. To fix these, remove the colon from line 25 so the line instead says `docker run --name=mysqltest -p 3306:3306 -dit -v "$homePath"/gitBrunching jacoballen4534/mysqltest:git-brunching-latest`
+![image](https://user-images.githubusercontent.com/42757966/79943365-d0cc7600-84bc-11ea-82e3-dbc874bccee5.png)
+* If you receive a docker daemon error, also try the fix above
+* If none of the following work, try killing the current docker container with `docker -ps`, and then `docker stop <container_id>`
+
+
 # Setting up and running the *Frontend Testing Suite*
 Cypress is a desktop application that is installed on your computer. 
 
