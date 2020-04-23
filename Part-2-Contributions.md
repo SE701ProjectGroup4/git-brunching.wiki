@@ -64,6 +64,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **Ken Fong**: DragonMeme
 - Fixed and re-modelled restaurant API (Issues [#177](https://github.com/SE701ProjectGroup4/git-brunching/issues/177), [#208](https://github.com/SE701ProjectGroup4/git-brunching/issues/208))
+- Fixed front-end GUI bug (Issue [#268](https://github.com/SE701ProjectGroup4/git-brunching/pull/268))
 ***
 
 **Lucas Hsieh**: jhsi517
