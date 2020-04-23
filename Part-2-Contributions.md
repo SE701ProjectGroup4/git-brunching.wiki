@@ -83,6 +83,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 **Mitchell Faulconbridge**: mitchfaulcon
 - Fixed dates being saved in the database in one timezone then being read out in a different one ([Issue #148](https://github.com/SE701ProjectGroup4/git-brunching/issues/148))
 - Made available booking times update as the number of guests changes ([Issue #272](https://github.com/SE701ProjectGroup4/git-brunching/issues/272))
+- Added confirmation when deleting reservations ([Issue #279](https://github.com/SE701ProjectGroup4/git-brunching/issues/279))
 ***
 
 **Richard Ng**: richardng12
