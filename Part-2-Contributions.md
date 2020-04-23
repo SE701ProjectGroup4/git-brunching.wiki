@@ -57,6 +57,11 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Converted backend to be database-name agnostic for better operations ([Issue #196](https://github.com/SE701ProjectGroup4/git-brunching/issues/196))
 ***
 
+**Raghav Garg**: raghavgarg32
+- Added a cancel button to menu popup which exits the menu ([Issue #187](https://github.com/SE701ProjectGroup4/git-brunching/issues/187))
+- Added a "Make Booking" button to menu popup which takes the user to the booking page ([Issue #188](https://github.com/SE701ProjectGroup4/git-brunching/issues/188))
+***
+
 **Jun Han Zhu**: tomatopaste202
 - Fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
 - Manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
