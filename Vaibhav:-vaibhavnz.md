@@ -1,1 +1,0 @@
-* **updated the tests for reservation API**
