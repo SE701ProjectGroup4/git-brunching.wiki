@@ -56,7 +56,9 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Wrote documentation for database setup in a variety of environments ([Issue #194](https://github.com/SE701ProjectGroup4/git-brunching/issues/194))
 - Converted backend to be database-name agnostic for better operations ([Issue #196](https://github.com/SE701ProjectGroup4/git-brunching/issues/196))
 ***
-
+**Joshua Kim**: style0403
+-Fixed a bug where the user could book the past date (Issues [#178](https://github.com/SE701ProjectGroup4/git-brunching/issues/178))
+***
 **Jun Han Zhu**: tomatopaste202
 - Fixed number of guests input ([Issue #206](https://github.com/SE701ProjectGroup4/git-brunching/issues/206))
 - Manually entering date ([Issue #155](https://github.com/SE701ProjectGroup4/git-brunching/issues/155))
