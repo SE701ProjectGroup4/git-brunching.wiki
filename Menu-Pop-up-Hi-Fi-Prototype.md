@@ -1,6 +1,9 @@
 For single page and multi-page menus:
 ![image](https://user-images.githubusercontent.com/29315717/80294167-b34c2480-87ba-11ea-89a8-cee133be56d4.png)
 
+If no menu is available for a restaurant, this image appears in place of the menu image:
+<img width="178" alt="NoMenuImage" src="https://user-images.githubusercontent.com/43238426/80296451-848c7900-87cf-11ea-8d9e-c2392db2acc7.PNG">
+
 ## Functionality
 - Clicking Cancel closes pop up.
 - Clicking outside of the main panel also closes pop up.
