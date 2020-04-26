@@ -6,7 +6,7 @@ The following document provides the specifications for the menu button which is 
 
 ## Properties
 
-This icon should have the following properties:
+The menu button icon should have the following properties:
 * Height: 24px
 * Width: 32px
 * Colour: white
