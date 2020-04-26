@@ -133,3 +133,8 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 **Vaibhav**: vaibhavnz
 * updated the tests for reservation API([#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294))
 * worked on frontend for editing.
+***
+
+**Yathursan Mohanathas**: yathu03
+* Created review feature in front end with a button and pop up ([Issue #197](https://github.com/SE701ProjectGroup4/git-brunching/issues/197))
+* Changed messages for booking page ([Issue #191](https://github.com/SE701ProjectGroup4/git-brunching/issues/191))
