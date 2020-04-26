@@ -76,6 +76,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 **Lucas Hsieh**: jhsi517
 - Implemented the API for searching restaurants Issues [#264](https://github.com/SE701ProjectGroup4/git-brunching/issues/264)
 - Implemented the SMTP server and integrated with the reservation API (Issues [#275](https://github.com/SE701ProjectGroup4/git-brunching/issues/275))
+- Create wiki page that explains SMTP account usage [See Here](https://github.com/SE701ProjectGroup4/git-brunching/wiki/SMTP-Server-Account-and-Usage)
 ***
 
 **Lola Garden**: lolagarden
