@@ -116,5 +116,5 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed tableCapacity undefinded bug ([Issue #283](https://github.com/SE701ProjectGroup4/git-brunching/issues/283))
 ***
 **Vaibhav**: vaibhavnz
-* updated the tests for reservation API[#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294)()
+* updated the tests for reservation API([#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294))
 * worked on frontend for editing.
