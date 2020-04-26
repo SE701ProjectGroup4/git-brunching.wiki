@@ -117,4 +117,4 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 **Vaibhav**: vaibhavnz
 * updated the tests for reservation API(#294)
-*worked on front end for editing
+* worked on frontend for editing.
