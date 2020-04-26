@@ -50,6 +50,10 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Created endpoint to get new restaurants ([Issue #276](https://github.com/SE701ProjectGroup4/git-brunching/issues/276))
 ***
 
+**James Beach**: jbea599
+- Added pop-up confirmation for leaving booking screen ([Issue #246](https://github.com/SE701ProjectGroup4/git-brunching/issues/246))
+***
+
 **Jed Robertson**: JedLJRobertson
 - Sub team leader
 - Added this wiki page
