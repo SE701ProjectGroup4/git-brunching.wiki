@@ -1,5 +1,5 @@
 For single page and multi-page menus:
-![Menu pop up diagram](https://user-images.githubusercontent.com/40927123/79405836-8a24da80-7fe9-11ea-9e36-30b44363103b.png)
+![image](https://user-images.githubusercontent.com/29315717/80294167-b34c2480-87ba-11ea-89a8-cee133be56d4.png)
 
 ## Functionality
 - Clicking Cancel closes pop up.
