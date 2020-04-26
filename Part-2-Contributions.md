@@ -89,7 +89,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Generated documentation for [self-assignment best practices](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Self-Assignment-Practices) 
 - Generated a [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Restaurant-Card-Hi-Fi-Prototype) for menu button component on restaurant cards ([Issue #179](https://github.com/SE701ProjectGroup4/git-brunching/issues/179))
 - Added menu button on restaurant cards as per hi-fi prototype specification ([Issue #180](https://github.com/SE701ProjectGroup4/git-brunching/issues/180))
-- Added blank menu popup [Issue #186](https://github.com/SE701ProjectGroup4/git-brunching/issues/186)
+- Added blank menu popup when menu button clicked ([Issue #186](https://github.com/SE701ProjectGroup4/git-brunching/issues/186))
 ***
 
 **Mitchell Faulconbridge**: mitchfaulcon
@@ -128,6 +128,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed the large guest number bug in the booking page and made enhancement on it ([Issue #175](https://github.com/SE701ProjectGroup4/git-brunching/issues/175), [Issue #193](https://github.com/SE701ProjectGroup4/git-brunching/issues/193))
 - Fixed tableCapacity undefinded bug ([Issue #283](https://github.com/SE701ProjectGroup4/git-brunching/issues/283))
 ***
+
 **Vaibhav**: vaibhavnz
 * updated the tests for reservation API([#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294))
 * worked on frontend for editing.
