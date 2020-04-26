@@ -36,6 +36,11 @@
 
 ***
 
+### Others
+* [SMTP Server Account and Usage](https://github.com/SE701ProjectGroup4/git-brunching/wiki/SMTP-Server-Account-and-Usage)
+
+***
+
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
 * [Team](https://github.com/SE701Group3/git-brunching/wiki/Team)
