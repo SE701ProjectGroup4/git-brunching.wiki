@@ -115,3 +115,6 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed the large guest number bug in the booking page and made enhancement on it ([Issue #175](https://github.com/SE701ProjectGroup4/git-brunching/issues/175), [Issue #193](https://github.com/SE701ProjectGroup4/git-brunching/issues/193))
 - Fixed tableCapacity undefinded bug ([Issue #283](https://github.com/SE701ProjectGroup4/git-brunching/issues/283))
 ***
+**Vaibhav**: vaibhavnz
+* updated the tests for reservation API(#294)
+*worked on front end for editing
