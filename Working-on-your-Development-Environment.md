@@ -36,9 +36,14 @@ This project uses MySql. MySql is a relational database management system, and c
 During development, we chose to use CloudSQL as it is free and easy to set up. Google has extensive documentation [here](https://cloud.google.com/sql/docs/mysql) but a general overview of the process looks like:
 
 1.  Create a MySQL instance via the Google Cloud console
-2.  Create a database
-3.  Set up a user that the Express backend can use to connect to the database (User tab -> Create user account. Set "Allow any host(%)".)
-4.  Add your computers IP address to the authorization whitelist (Authorization -> Add network)
+2.  Create a database called restaurant_db
+3.  Set up a user that the Express backend can use to connect to the database (Users tab -> Create user account. Set "Allow any host(%)".)
+4.  Add your computers IP address to the authorization whitelist (Connections tab -> Authorized Networks -> Add network)
+5.  From the Google Cloud Platform menu (top left), select storage in the storage tab
+6.  Create a bucket, which will be used to store the database set-up file, then go into the newly created bucket
+7.  From this bucket, select upload files, and upload 'restaurant_db.sql' found in git-brunching/backend
+8.  From the Google Cloud Platform menu, go back to SQL, and into the newly created MySQL instance
+9.  From the top menu, select import, and import the restaurant_db.sql from our newly created bucket. This will set up the database. 
 
 When configuring the application (below), use the IP address provided by Google for `DB_HOST` and the username and password configured in step 3. 
 
