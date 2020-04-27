@@ -22,8 +22,11 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 ***
 
 **Dhruv Phadnis**: mini
-- Made hi-fi prototype for menus
-- Minor bug fixes
+- Made HiFi prototype for popup menus [(Issue #185)](https://github.com/SE701ProjectGroup4/git-brunching/issues/185)
+- Implemented displaying multi-page menus [(Issue #182)](https://github.com/SE701ProjectGroup4/git-brunching/issues/182)
+- Minor bug fixes [(Issue #262)](https://github.com/SE701ProjectGroup4/git-brunching/issues/262)
+
+
 ***
 
 **Gargi Bansal**: gargi-bansal
