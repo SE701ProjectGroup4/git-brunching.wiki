@@ -99,6 +99,14 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added confirmation when deleting reservations ([Issue #279](https://github.com/SE701ProjectGroup4/git-brunching/issues/279))
 ***
 
+***
+**Nathan Mills**: NathanMills1
+- Sub team leader
+- Undefined booking reference ([Issue #168](https://github.com/SE701ProjectGroup4/git-brunching/issues/168))
+- Monitored and marked off Users tests, Issues #160-#167
+- Updated wiki section for setting up database using Google Cloud
+***
+
 **Raghav Garg**: raghavgarg32
 - Added a cancel button to menu popup which exits the menu ([Issue #187](https://github.com/SE701ProjectGroup4/git-brunching/issues/187))
 - Added a "Make Booking" button to menu popup which takes the user to the booking page ([Issue #188](https://github.com/SE701ProjectGroup4/git-brunching/issues/188))
