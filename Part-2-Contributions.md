@@ -114,6 +114,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added a cancel button to menu popup which exits the menu ([Issue #187](https://github.com/SE701ProjectGroup4/git-brunching/issues/187))
 - Added a "Make Booking" button to menu popup which takes the user to the booking page ([Issue #188](https://github.com/SE701ProjectGroup4/git-brunching/issues/188))
 - Updated menu popup documentation to include documentation on additional buttons for restaurant's locations and website ([Issue #302](https://github.com/SE701ProjectGroup4/git-brunching/issues/302))
+- Added a button to menu popup that takes the user to the restaurant's website ([Issue #300](https://github.com/SE701ProjectGroup4/git-brunching/issues/300))
 ***
 
 **Richard Ng**: richardng12
