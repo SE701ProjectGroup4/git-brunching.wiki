@@ -78,7 +78,7 @@ _example request URL_: https://localhost:5001/api/reviews
 ## /api/reviews/{reviewID}
 Method: **DELETE**
 
-Description: This method is used to review
+Description: This method is used to delete a review object
 
 ### Input
 Path Parameters
