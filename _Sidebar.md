@@ -18,7 +18,7 @@
 ### Architecture
 #### Back End Architecture
 * [High-Level Architecture & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture-&-Database-Schema)
-* [API Documentation]()
+* API Documentation
    * [Menu API](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Menu-API)
    * [Reviews API](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Reviews-API)
 #### Testing Architecture
