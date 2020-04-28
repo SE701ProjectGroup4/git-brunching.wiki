@@ -56,6 +56,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 
 **James Beach**: jbea599
 - Added pop-up confirmation for leaving booking screen ([Issue #246](https://github.com/SE701ProjectGroup4/git-brunching/issues/246))
+- Bugfix popup ([Issue #301](https://github.com/SE701ProjectGroup4/git-brunching/issues/301))
 ***
 
 **Jed Robertson**: JedLJRobertson
