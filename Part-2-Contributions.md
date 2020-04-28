@@ -45,6 +45,7 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Created API endpoints for Reviews and routing ([Issue #209](https://github.com/SE701ProjectGroup4/git-brunching/issues/209))
 - Created API endpoints for Menus and routing ([Issue #184](https://github.com/SE701ProjectGroup4/git-brunching/issues/184))
 - Created Swagger documentation for APIs
+- Created Documentation on wiki for Menu and Reviews routing ([Issue #288](https://github.com/SE701ProjectGroup4/git-brunching/issues/288))
 ***
 
 **Jainal Gandhi**: JainalGandhi
