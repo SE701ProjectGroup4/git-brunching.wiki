@@ -102,7 +102,6 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Fixed dates being saved in the database in one timezone then being read out in a different one ([Issue #148](https://github.com/SE701ProjectGroup4/git-brunching/issues/148))
 - Made available booking times update as the number of guests changes ([Issue #272](https://github.com/SE701ProjectGroup4/git-brunching/issues/272))
 - Added confirmation when deleting reservations ([Issue #279](https://github.com/SE701ProjectGroup4/git-brunching/issues/279))
-***
 
 ***
 **Nathan Mills**: NathanMills1
@@ -125,6 +124,11 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Updated backend testing suite documentation
 ***
 
+**Vaibhav**: vaibhavnz
+* updated the tests for reservation API([#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294))
+* worked on frontend for editing.
+***
+
 **Wendy Yao**: wryao64
 - Updated Restaurant table in database, dump script & API ([Issue #202](https://github.com/SE701ProjectGroup4/git-brunching/issues/202))
 - Created Review table in database and updated dump script ([Issue #210](https://github.com/SE701ProjectGroup4/git-brunching/issues/210))
@@ -138,17 +142,14 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added test cases for backend api capacity ([Issue #240](https://github.com/SE701ProjectGroup4/git-brunching/issues/240))
 ***
 
+**Yathursan Mohanathas**: yathu03
+* Created review feature in front end with a button and pop up ([Issue #197](https://github.com/SE701ProjectGroup4/git-brunching/issues/197))
+* Changed messages for booking page ([Issue #191](https://github.com/SE701ProjectGroup4/git-brunching/issues/191))
+***
+
 **Yifei Chen**: yfchen12
 - Created API endpoint to get the minimum MinGuests and maximum MaxGuests of tables in a restaurant ([Issue #223](https://github.com/SE701ProjectGroup4/git-brunching/issues/223))
 - Fixed the large guest number bug in the booking page and made enhancement on it ([Issue #175](https://github.com/SE701ProjectGroup4/git-brunching/issues/175), [Issue #193](https://github.com/SE701ProjectGroup4/git-brunching/issues/193))
 - Fixed tableCapacity undefinded bug ([Issue #283](https://github.com/SE701ProjectGroup4/git-brunching/issues/283))
 ***
 
-**Vaibhav**: vaibhavnz
-* updated the tests for reservation API([#294](https://github.com/SE701ProjectGroup4/git-brunching/pull/294))
-* worked on frontend for editing.
-***
-
-**Yathursan Mohanathas**: yathu03
-* Created review feature in front end with a button and pop up ([Issue #197](https://github.com/SE701ProjectGroup4/git-brunching/issues/197))
-* Changed messages for booking page ([Issue #191](https://github.com/SE701ProjectGroup4/git-brunching/issues/191))
