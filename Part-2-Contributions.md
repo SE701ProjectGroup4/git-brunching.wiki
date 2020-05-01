@@ -88,6 +88,8 @@ Warning!: _Github Wiki deals poorly with concurrent access, please don't keep th
 - Added menus to be displayed when users click on the menu button ([Issue #181](https://github.com/SE701ProjectGroup4/git-brunching/issues/181))
 - Made hi-fi prototype of the 'no menu' image [hi-fi prototype](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Menu-Pop-up-Hi-Fi-Prototype)
 - Implemented 'no menu' image functionality ([Issue #297](https://github.com/SE701ProjectGroup4/git-brunching/issues/297))
+- Presenter in the Git Brunching demo
+- Editor of the Git Brunching video demo
 ***
 
 **Madeleine Beagley**: maddiebeagley
